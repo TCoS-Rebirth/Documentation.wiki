@@ -103,36 +103,3 @@ Server answers *S2C\_CS\_CREATE\_CHARACTER\_ACK*
 After clicking on "Enter World", Client sends *C2S\_CS\_SELECT\_CHARACTER* (character id)  
 Server answers *S2C\_CS\_SELECT\_CHARACTER\_ACK* (**MYSTERIOUS DWORD**)
 
-## List of Packets ID ##
-
-CONNECT = 0xFFFD;  
-DISCONNECT = 0xFFFE;
-  
-###Client (login phase)
-C2L\_USER\_LOGIN = 0;  
-C2L\_QUERY\_UNIVERSE\_LIST = 2;  
-C2L\_UNIVERSE\_SELECTED = 4;  
-
-### Login Server (login phase)
-L2C\_USER\_LOGIN\_ACK = 1;     
-L2C\_QUERY\_UNIVERSE\_LIST\_ACK = 3;  
-L2C\_UNIVERSE\_SELECTED\_ACK = 5;
-
-### Client (game world phase)
-C2S\_TRAVEL\_CONNECT = 0;  
-C2S\_WORLD\_PRE\_LOGIN\_ACK = 2;  
-C2S\_WORLD\_LOGIN\_ACK = 4;  
-C2S\_WORLD\_LOGOUT = 5;  
-C2S\_TRAVEL\_WORLD = 7;  
-C2S\_CS\_CREATE\_CHARACTER = 0x1C;//28  
-C2S\_CS\_SELECT\_CHARACTER = 0x20;//32  
-
-### Game Server (game world phase)
-S2C\_WORLD\_PRE\_LOGIN = 1;  
-S2C\_WORLD\_LOGIN = 3;
-S2C\_WORLD\_LOGOUT\_ACK = 6;  
-S2C\_TRAVEL\_WORLD\_ACK = 8;  
-S2C\_CS\_LOGIN = 27;  
-S2C\_CS\_CREATE\_CHARACTER\_ACK = 0x1D;//29  
-S2C\_CS\_SELECT\_CHARACTER\_ACK = 0x21;//33  
-
