@@ -1,5 +1,5 @@
 # General #
-All reversing documented here is currently based on the client beta 0.9.
+All reversing documented here is currently based on the client beta 0.9. Test
 ### Sb\_client.exe arguments ###
 --show\_console: show the console displaying the log (you can also take control of the console and use some functions/load packages)  
 --packet_log: enable logging of the packets sended et received  
