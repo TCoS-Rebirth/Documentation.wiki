@@ -9,7 +9,7 @@
   L2C_UNIVERSE_SELECTED_ACK = 5
 }</code></pre>
 
-<pre><code>enum GameHeader {
+<pre><code>enum GameOpcode {
             CONNECT = 0xFFFD,
             DISCONNECT = 0xFFFE,
             C2S_TRAVEL_CONNECT = 0,
