@@ -1,3 +1,4 @@
+``` cpp
 enum eLoginRequestResult {
   LRR_NONE ,
   LRR_INVALID_REVISION ,
@@ -48,3 +49,4 @@ enum EquipmentSlot {
   ES_SLOTCOUNT ,
   ES_NO_SLOT 
 }
+```
