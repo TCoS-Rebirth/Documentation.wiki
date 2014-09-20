@@ -1,4 +1,4 @@
-<pre><code>enum LoginHeader {
+<pre><code>enum LoginOpcode {
   CONNECT = 0xFFFD,
   DISCONNECT = 0xFFFE,
   C2L_USER_LOGIN = 0,
