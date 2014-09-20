@@ -2,11 +2,11 @@
 Every packet I have seen in the login process (login+ select universe) have this header: 
 
 ``` cpp
-    struct PacketHeader (32 bits)
-    {
-      WORD PacketID;  
-      WORD PacketSize;
-    }  
+struct PacketHeader (32 bits)
+ {
+   WORD PacketID;  
+   WORD PacketSize;
+ }  
 ```
 
 If the PacketSize attribute does not match the actual packet size, the client will not trigger the ReadMessage or will trigger an error. If the client wants to read more data than you give to him, it will sayin the logs: "**PACKET\_NAME READ BUFFER OVERFLOW**".
@@ -17,36 +17,36 @@ Note: For what I've seen so far, the client does not check the size in its read 
 *Note*: The following sizes does not take the packet's header into account, because the size contained in the packet's header do the same.
 
 ``` cpp  
-    struct CONNECT (4 bytes) 
-    {
-      struct PacketHeader header;
-      DWORD unknownDword; //statuscode?
-    };
+struct CONNECT (4 bytes) 
+{
+  struct PacketHeader header;
+  DWORD unknownDword; //statuscode?
+};
     
-    struct DISCONNECT (various size) 
-    {
-      struct PacketHeader header;
-      DWORD unknownDword; //statuscode?
-      DWORD reasonNumChars;//num chars in the reason string
-      char [reasonNumChars*2] reason;//in UTF16-LE
-    };
+struct DISCONNECT (various size) 
+{
+  struct PacketHeader header;
+  DWORD unknownDword; //statuscode?
+  DWORD reasonNumChars;//num chars in the reason string
+  char [reasonNumChars*2] reason;//in UTF16-LE
+};
     
-    struct C2L_USER_LOGIN (various size) 
-    {
-      struct PacketHeader header;
-      DWORD clientVersion;//svn build version
-      DWORD loginNumCharacters;
-      BYTE[loginNumCharacters*2] loginString;//in UTF-16LE
-      DWORD passwordNumCharacters;
-      BYTE[passwordNumCharacters * 2] passwordString;//in UTF16-LE
-    };
+struct C2L_USER_LOGIN (various size) 
+{
+  struct PacketHeader header;
+  DWORD clientVersion;//svn build version
+  DWORD loginNumCharacters;
+  BYTE[loginNumCharacters*2] loginString;//in UTF-16LE
+  DWORD passwordNumCharacters;
+  BYTE[passwordNumCharacters * 2] passwordString;//in UTF16-LE
+};
     
-    struct L2C_USER_LOGIN_ACK (2 DWORDS = 8 bytes) 
-    {
-      struct PacketHeader header;
-      DWORD zeroDword;//unknown data, its value does nothing
-      DWORD statusCode;
-    };    
+struct L2C_USER_LOGIN_ACK (2 DWORDS = 8 bytes) 
+{
+  struct PacketHeader header;
+  DWORD zeroDword;//unknown data, its value does nothing
+  DWORD statusCode;
+};    
 ```
 
 statusCode possible values:
@@ -58,23 +58,23 @@ statusCode possible values:
  - above 3: to investigate!        
     
 ``` cpp
-    struct C2L_QUERY_UNIVERSE_LIST (empty) 
-    {
-      struct PacketHeader header;
-    };  
+struct C2L_QUERY_UNIVERSE_LIST (empty) 
+{
+  struct PacketHeader header;
+};  
     
-    struct Universe (various size)
-    {
-      DWORD universeID;
-      DWORD universeNameNumChars;
-      BYTE[universeNameNumChars*2] universeName; //UTF16-LE
-      DWORD universeLanguageNumChars;
-      BYTE[universeLanguageNumChars*2] universeLanguage; //UTF16-LE
-      DWORD universeTypeNumChars;
-      BYTE[universeTypeNumChars*2] universeType; //UTF16-LE
-      DWORD universePopulationNumChars;
-      BYTE[universePopulationNumChars*2] universePopulation; //UTF16-LE
-    };
+struct Universe (various size)
+{
+  DWORD universeID;
+  DWORD universeNameNumChars;
+  BYTE[universeNameNumChars*2] universeName; //UTF16-LE
+  DWORD universeLanguageNumChars;
+  BYTE[universeLanguageNumChars*2] universeLanguage; //UTF16-LE
+  DWORD universeTypeNumChars;
+  BYTE[universeTypeNumChars*2] universeType; //UTF16-LE
+  DWORD universePopulationNumChars;
+  BYTE[universePopulationNumChars*2] universePopulation; //UTF16-LE
+};
     
     struct L2C_QUERY_UNIVERSE_LIST_ACK (various size) 
     {
