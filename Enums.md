@@ -1,4 +1,5 @@
-<pre><code>enum eLoginRequestResult {
+<pre><code>
+enum eLoginRequestResult {
     LRR_NONE ,
     LRR_INVALID_REVISION ,
     LRR_INVALID_USERNAME ,
@@ -10,15 +11,19 @@
     LRR_BANNED_ACCOUNT ,
     LRR_SUSPENDED_ACCOUNT ,
     LRR_DISABLED_ACCOUNT 
-}</code><pre>
+}
+</code><pre>
 
-<pre><code>enum EPawnStates {
+<pre><code>
+enum EPawnStates {
     PS_NONE ,
     PS_ALIVE ,
     PS_DEAD 
-}</code><pre>
+}
+</code><pre>
 
-<pre><code>enum EquipmentSlot {
+<pre><code>
+enum EquipmentSlot {
     ES_CHEST ,
     ES_LEFTGLOVE ,
     ES_RIGHTGLOVE ,
@@ -47,4 +52,5 @@
     ES_RIGHTSHIN ,
     ES_SLOTCOUNT ,
     ES_NO_SLOT 
-}</code><pre>
+}
+</code><pre>
