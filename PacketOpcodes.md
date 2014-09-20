@@ -1,5 +1,5 @@
 Test
-<code>
+<code><pre>
 enum LoginHeader {
   CONNECT = 0xFFFD,
   DISCONNECT = 0xFFFE,
@@ -10,4 +10,4 @@ enum LoginHeader {
   C2L_UNIVERSE_SELECTED = 4,
   L2C_UNIVERSE_SELECTED_ACK = 5
 }
-</code>
+</pre></code>
