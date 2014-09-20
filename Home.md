@@ -68,7 +68,7 @@ To find quickly which message has a specific ID, in OllyDBG use "find command" a
 **L2C**: Login server to Client  
 **C2S**: Client to Server  
 **S2C**: Server to Client  
-**S2R**: I think for server broadcast  
+**S2R**: I think for server broadcast  //valoo: i think this stands for relevance (for your client visible objects or so, some asserts gave messages of that relevance-kind)
 
 There are other prefix but currently they are not involved in the phases I study.
 
