@@ -13,7 +13,7 @@ enum LoginMessageId {
 ```
 
 ``` cpp
-enum GameIds {
+enum GameMessageIds {
   CONNECT = 0xFFFD,
   DISCONNECT = 0xFFFE,
 
