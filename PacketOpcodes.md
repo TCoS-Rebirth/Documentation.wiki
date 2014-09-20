@@ -1,6 +1,6 @@
 Test
-
-`enum LoginHeader {
+<code>
+enum LoginHeader {
   CONNECT = 0xFFFD,
   DISCONNECT = 0xFFFE,
   C2L_USER_LOGIN = 0,
@@ -9,4 +9,5 @@ Test
   L2C_QUERY_UNIVERSE_LIST_ACK = 3,
   C2L_UNIVERSE_SELECTED = 4,
   L2C_UNIVERSE_SELECTED_ACK = 5
-}`
+}
+</code>
