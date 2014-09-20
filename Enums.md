@@ -1,5 +1,22 @@
+<pre><code>enum eLoginRequestResult {
+    LRR_NONE ,
+    LRR_INVALID_REVISION ,
+    LRR_INVALID_USERNAME ,
+    LRR_INVALID_PASSWORD ,
+    LRR_AUTHENTICATE_FAILED ,
+    LRR_LOGIN_ADD_FAILED ,
+    LRR_LOGIN_CONNECT_FAILED ,
+    LRR_INVALID_ACTIVE_CODE ,
+    LRR_BANNED_ACCOUNT ,
+    LRR_SUSPENDED_ACCOUNT ,
+    LRR_DISABLED_ACCOUNT 
+}</code><pre>
 
-
+<pre><code>enum EPawnStates {
+    PS_NONE ,
+    PS_ALIVE ,
+    PS_DEAD 
+}</code><pre>
 
 <pre><code>enum EquipmentSlot {
     ES_CHEST ,
