@@ -27,4 +27,12 @@ struct CharacterStatsRecord {
       var (CharacterStatsRecord) float DamageBonus;
       var (CharacterStatsRecord) float CopyHealth;
 }
+
+struct UniverseInfo {
+      var int Id;
+      var string Name;
+      var string Language;
+      var string Type;
+      var string Population;
+}
 </code></pre>
