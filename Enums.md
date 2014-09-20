@@ -12,17 +12,13 @@ enum eLoginRequestResult {
     LRR_SUSPENDED_ACCOUNT ,
     LRR_DISABLED_ACCOUNT 
 }
-</code><pre>
 
-<pre><code>
 enum EPawnStates {
     PS_NONE ,
     PS_ALIVE ,
     PS_DEAD 
 }
-</code><pre>
 
-<pre><code>
 enum EquipmentSlot {
     ES_CHEST ,
     ES_LEFTGLOVE ,
