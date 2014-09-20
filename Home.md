@@ -79,7 +79,7 @@ Every packet I have seen in the login process (login+ select universe) have this
 
     struct PacketHeader (32 bits)
     {
-      WORD PacketID;  
+      WORD PacketOpcode;  
       WORD PacketSize;
     }  
 
