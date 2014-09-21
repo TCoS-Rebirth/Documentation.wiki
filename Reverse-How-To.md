@@ -3,7 +3,7 @@
 ## Resources to read
  - [Reverse Engineering for Beginners](http://beginners.re/): (**MUST READ**) Awesome free book, ~700 pages but you can go slowly and focus on what you need for TCoS, which means x86 Visual Studio 32 bits stuff. There are plenty of examples in other assembly but you can bypass them.
  - [Introduction to server side emulation](http://cellframework.sourceforge.net/uploads/Introduction%20to%20Server%20Side%20Emulation.pdf): Very easy to read, draw a big picture of the task of making an emulated server
- - [Introduction to Assembly](http://reversewithme.blogspot.fr/2013/12/sensepost-crash-course-in-x86-assembly.html): You have to know a little about assembly. No need to be a guru but what is important is to understand memory and registers. The blog [RevereWithMe](http://reversewithme.blogspot.fr) has lot of good information.
+ - [Introduction to Assembly](http://reversewithme.blogspot.fr/2013/12/sensepost-crash-course-in-x86-assembly.html): You have to know a little about assembly. No need to be a guru but what is important is to understand memory and registers. The blog [ReverseWithMe](http://reversewithme.blogspot.fr) has lot of good information.
  - [The Legend of R4ndom](http://thelegendofrandom.com/blog/): If reading "Reverse Engineering for Beginners" scares you you can start by these tutorials. You will learn by practicing how to use OllyDbg and what reversing is. Very good learning curve. Oriented at cracking but the base is the same.
 
 ## Tools
@@ -26,9 +26,12 @@ Then to perform dynamic analysis, I use Ollydbg. Breaking on the ReadMessage fun
 I recommend you to use a modified version of OllyDbg, like the one available on legend of r4ndom. (but I don't know why syntax highlighting does not work for me...).
 
 ##  Step by step: reversing the C2L\_USER\_LOGIN packet
+    [Finding the interesting packet][]  
+    [Analyzing the packet layout][]
+
 This step by step is for beginners so it tries to explain as much as possible what is going on at each step, so you can then do the same for other packets. That's why there is sometimes a lot of text to explain something which will seem obvious to someone who already did reverse engineering. If you are confortable with OllyDbg, IDA, C++ and dll, you can directly read the **Quick Summary** above section.
 
-**You should read the general page (home page) of this wiki before reading this step by step. At least the networking part.**
+**You should read the [General page](home) (Home page) of this wiki before reading this step by step. At least the networking part.**
 
 ###Finding the interesting packet
 So, you just saw on the client logs that the client sends a packet with the ID "0" when you enter your login and your password (we won't consider the CONNECT packet). First things to do is to identify what this packet is.  
