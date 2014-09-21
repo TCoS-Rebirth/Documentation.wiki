@@ -27,17 +27,24 @@ I recommend you to use a modified version of OllyDbg, like the one available on 
 
 ##  Step by step: reversing the C2L\_USER\_LOGIN packet
 This step by step is for beginners so it tries to explain as much as possible what is going on at each step, so you can then do the same for other packets. That's why there is sometimes a lot of text to explain something which will seem obvious to someone who already did reverse engineering. If you are confortable with OllyDbg, IDA, C++ and dll, you can directly read the **Quick Summary** above section.
+
+**You should read the general page (home page) of this wiki before reading this step by step. At least the networking part.**
+
 ###Finding the interesting packet
-So, you just saw on the client logs that the client sends a packet with the ID "0" when you enter your login and your password. First things to do is to identify what this packet is.  
+So, you just saw on the client logs that the client sends a packet with the ID "0" when you enter your login and your password (we won't consider the CONNECT packet). First things to do is to identify what this packet is.  
 Open OllyDbg, load Sb\_client.exe but no need to run it.  
 Right-click on the assembly view, click on "**View->SBPacket.dll**". This will display the module **SBPacket.dll** on the assembly view (do not forget that you explore one module -dll file- at a time when you do things like search, search strings etc...).  
 
 Now **CTRL+F** and type **mov ax, 0** <== the number zero here is your packet ID, so if you were looking for the packet, let's say, 4, you would have put a 4 instead of 0. Click on **Find**.  
-Wait...what? OllyDbg finds nothing! Yes, as you will see, often in assembly to put zero in a register, the compiler does not use *MOV* but *XOR* instead. *XOR AX, AX* is the same thing as *MOV AX,0* because xoring a number with itself returns 0. As XOR is a little bit quicker than MOV compiler optimizes and use XOR. If you're looking for another number than zero, MOV will be used.
+Wait...what? OllyDbg finds nothing! Yes, as you will see, often in assembly to put zero in a register, the compiler does not use *MOV* but *XOR* instead. *XOR AX, AX* is the same thing as *MOV AX,0* because xoring a number with itself returns 0. As XOR is a little bit quicker than MOV compiler optimizes and use XOR. If you're looking for another number than zero, MOV will be used.  
+[![Find packet](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_find_packet.png "Find packet")](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_find_packet.png)
  
 Well so look for **XOR AX,AX**.  
 OllyDbg will show you where this assembly instruction is used. Luckily for us it is used only in the GetId() function of the d\_packet classes! So look on the left and you will see the function name.  
 Here it is **"?GetID@?$d_packet@UC2S\_TRAVEL\_CONNECT@@@d\_mmos@@SA?BGXZ"**. The name is mangled (I won't explain what it is, see the resources to read if you want to understand, or google for it ;) ). But that's not a big deal as we can see the packet name clearly, here **C2S\_TRAVEL\_CONNECT**.  
+
+[![Packet name](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_name.png "Packet name")](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_name.png)
+
 
 ***And here is an important thing:***
 
@@ -46,4 +53,13 @@ So here it means that the method **GetID** returning 0 has been written once for
 
 To solve this problem, I use **IDA**. Open IDA and load **SBPacket.dll**. Wait for the analysis to finish. Then go to the **Export** section. Here you've got all the functions/methods that the dll expose to the outside world. Use **ALT+T** to open the find window, type the name of the previous packet (C2S\_TRAVEL\_CONNECT), ENTER, and then **CTRL+T** until you find the **GetID** method. Here you can see that IDA "demangles" the method's names. Double click on the method. It opens and *IDA-View* with assembly code. On the top of the assembly code, you can see the comments "**; Exported entry 1970 ...** etc. So you've got all the names this actual piece of code has. And you can see that this is also the name of the d\_packet<C2L\_USER\_LOGIN>::GetID() method!  
 Here you are, you've got your packet: **C2L\_USER\_LOGIN**. 
+
+[![Use IDA](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_id_ida.png "Use IDA")](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_id_ida.png)
+
+###Analyzing the packet layout
+Now we've got our packet name, we can study how it is crafted. Actually there is two ways for this because d\_mmos.dll contains both the read and write method for each packet, which that ***we have access to a little part of the server code***. Well in fact this is not as useful as we could think at first thoughts but it's always cool to know and can be useful sometimes.
+
+We will now study the **d\_serializable::WriteMessage<C2L\_USER\_LOGIN> (d\_mmos::d\_message&)** method.
+
+
 
