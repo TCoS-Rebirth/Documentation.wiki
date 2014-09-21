@@ -1,8 +1,8 @@
 #Quick reverse How-To
 [Resources to read](#resources-to-read)  
-[Tools](#tools)
+[Tools](#tools)  
 [Quick summary](#quick-summary)  
-[Step by step: reversing the C2L USER LOGIN packet](step-by-step-reversing-the-c2l-user-login-packet)
+[Step by step: reversing the C2L USER LOGIN packet](#step-by-step-reversing-the-c2l-user-login-packet)
 ## Resources to read
  - [Reverse Engineering for Beginners](http://beginners.re/): (**MUST READ**) Awesome free book, ~700 pages but you can go slowly and focus on what you need for TCoS, which means x86 Visual Studio 32 bits stuff. There are plenty of examples in other assembly but you can bypass them.
  - [Introduction to server side emulation](http://cellframework.sourceforge.net/uploads/Introduction%20to%20Server%20Side%20Emulation.pdf): Very easy to read, draw a big picture of the task of making an emulated server
