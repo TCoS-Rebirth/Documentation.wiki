@@ -18,7 +18,7 @@ S2C_WORLD_LOGIN {
     BYTE epawnState pawnState //ePawnState { NONE = 0, ALIVE = 1, DEATH = 2 }
     DWORD unknown10
     DWORD baseMoveSpeed //float - 2=normal
-    DWORD unknown11 //some kind of flags ('[1-9]50' = green arrow (latency simulation maybe?)
+    DWORD unknown11 //some kind of flags (550 = green arrow (latency simulation maybe?)
     DWORD unknown12
   //pawnStream end
   //PlayerStatsStream
