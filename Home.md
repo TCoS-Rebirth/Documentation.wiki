@@ -15,7 +15,8 @@ In etc/client/sb\_client.rc, modifie the line with
 **client/net/login_addr** with desired IP and port.
 
 # Packet Acquisition: approximative flow #
-![Global workflow](GlobalLayout.png "Global workflow")
+
+![Global Workflow](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/GlobalLayout.png "Global Sorkflow")
 
 The methods called in SB\_client makes the work of calling the ReadMessage<struct MessageType> and the "onBlablabla" callback related to it.  
 So by studying these methods, we should be able to understand the date wanted in the packet, and maybe even the *struct MessageType* layout.
