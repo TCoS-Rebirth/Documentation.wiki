@@ -15,6 +15,7 @@ In etc/client/sb\_client.rc, modifie the line with
 **client/net/login_addr** with desired IP and port.
 
 # Packet Acquisition: approximative flow #
+![alt text](GlobalLayout.png "Global workflow")
 *Note*: Beginning of guessing part based on observations of the dll assembly code and debug step by step.
 d\_mmos packet acquisition loop detect new message.
 According to the ID , calls a method in SB\_client.exe.
