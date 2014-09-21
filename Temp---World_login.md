@@ -7,37 +7,37 @@ S2C_WORLD_LOGIN {
   DWORD unknown1 //could be AccountID (based on sdk hints), but not sure
   BYTE unknown2
   //pawnStream
-  DWORD unknown3 //maybe something with struct CharacterIdentity?
-  DWORD unknown4
-  DWORD unknown5
-  DWORD unknown6
-  DWORD unknown7
-  DWORD unknown8
-  BYTE physicsType //1 = walking/normal, 4= flying...
-  BYTE unknown9
-  BYTE epawnState pawnState //ePawnState { NONE = 0, ALIVE = 1, DEATH = 2 }
-  DWORD unknown10
-  DWORD baseMoveSpeed //float - 2=normal
-  DWORD unknown11 //some kind of flags ('[1-9]50' = green arrow (latency simulation maybe?)
-  DWORD unknown12
+    DWORD unknown3 //maybe something with struct CharacterIdentity?
+    DWORD unknown4
+    DWORD unknown5
+    DWORD unknown6
+    DWORD unknown7
+    DWORD unknown8
+    BYTE physicsType //1 = walking/normal, 4= flying...
+    BYTE unknown9
+    BYTE epawnState pawnState //ePawnState { NONE = 0, ALIVE = 1, DEATH = 2 }
+    DWORD unknown10
+    DWORD baseMoveSpeed //float - 2=normal
+    DWORD unknown11 //some kind of flags ('[1-9]50' = green arrow (latency simulation maybe?)
+    DWORD unknown12
   //pawnStream end
   //PlayerStatsStream
-  DWORD famePoints //float
-  DWORD pepPoints //float
-  DWORD unknown13
-  BYTE remainingAttributePoints
-  DWORD currentHealth //float
-  BYTE unknown14 //0 = normal,1 = camera recenters, 2 only jump/freecam, above = recenters, no control/buggy movement, maybe it's enum ECamOrientation
-  DWORD moveSpeed //[1..100]
-  struct CharacterStatsRecord //see Structs
+    DWORD famePoints //float
+    DWORD pepPoints //float
+    DWORD unknown13
+    BYTE remainingAttributePoints
+    DWORD currentHealth //float
+    BYTE unknown14 //0 = normal,1 = camera recenters, 2 only jump/freecam, above = recenters, no control/buggy movement, maybe it's enum ECamOrientation
+    DWORD moveSpeed //[1..100]
+    struct CharacterStatsRecord characterStats //see Structs
   //playerStatsStream end
-  DWORD unknownSlider //int32 portrait vertical bar 1=centered
-  DWORD unknown15
-  DWORD unknown16
-  DWORD unknown17
+    DWORD unknownSlider //int32 portrait vertical bar 1=centered
+    DWORD unknown15
+    DWORD unknown16
+    DWORD unknown17
   //playerEffectsStream
-  DWORD numEffects
-  DWORD effect * numEffects
+    DWORD numEffects
+    DWORD effect * numEffects
   //playerEffectsStream end
   DWORD unknown18
   BYTE unknown19
