@@ -292,13 +292,13 @@ For what I've found for now, the first byte of the WORD contains lod3\[0\] (race
 
 ``` cpp
 
-struct C2L_CS_SELECT_CHARACTER
+struct C2L_CS_SELECT_CHARACTER (size = 4 bytes)
 {
   struct PacketHeader header;
   DWORD characterId;
 };
 
-struct S2C_CS_SELECT_CHARACTER_ACK
+struct S2C_CS_SELECT_CHARACTER_ACK (size = 4 bytes)
 {
   struct PacketHeader header;
   DWORD status;//mysterious 32 bits
