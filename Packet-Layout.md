@@ -1,5 +1,5 @@
 ## Packets layout ##
-Every packet I have seen in the login process (login+ select universe) have this header: 
+Every packet has this header: 
 
 ``` cpp
 struct PacketHeader (32 bits)
