@@ -65,7 +65,7 @@ Here you are, you've got your packet: **C2L\_USER\_LOGIN**.
 ###Analyzing the packet layout
 Now we've got our packet name, we can study how it is crafted. Actually there is two ways for this because d\_mmos.dll contains both the read and write method for each packet, which means that ***we have access to a little part of the server code***. Well in fact this is not as useful as we could think at first thoughts but it's always cool to know and can be useful sometimes.
 
-We will now study the **d\_serializable::WriteMessage<C2L\_USER\_LOGIN> (d\_mmos::d\_message&)** method. As a little exercice I will let you find it in IDA.
+We will now study the **d\_serializable::WriteMessage\<C2L\_USER\_LOGIN\> (d\_mmos::d\_message&)** method. As a little exercice I will let you find it in IDA.
 
 Now that you are on the actual code of the method, let's start analysing it to understand the layout of the packet.
 
