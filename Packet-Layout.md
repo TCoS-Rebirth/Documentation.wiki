@@ -255,6 +255,7 @@ struct Item
   DWORD
   BYTE
   BYTE
+  BYTE
   DWORD
 };
 
