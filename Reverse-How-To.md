@@ -63,9 +63,20 @@ Here you are, you've got your packet: **C2L\_USER\_LOGIN**.
 [![Use IDA](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_id_ida.png "Use IDA")](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/step_by_step_packet_id_ida.png)
 
 ###Analyzing the packet layout
-Now we've got our packet name, we can study how it is crafted. Actually there is two ways for this because d\_mmos.dll contains both the read and write method for each packet, which that ***we have access to a little part of the server code***. Well in fact this is not as useful as we could think at first thoughts but it's always cool to know and can be useful sometimes.
+Now we've got our packet name, we can study how it is crafted. Actually there is two ways for this because d\_mmos.dll contains both the read and write method for each packet, which means that ***we have access to a little part of the server code***. Well in fact this is not as useful as we could think at first thoughts but it's always cool to know and can be useful sometimes.
 
-We will now study the **d\_serializable::WriteMessage<C2L\_USER\_LOGIN> (d\_mmos::d\_message&)** method.
+We will now study the **d\_serializable::WriteMessage<C2L\_USER\_LOGIN> (d\_mmos::d\_message&)** method. As a little exercice I will let you find it in IDA.
+
+Now that you are on the actual code of the method, let's start analysing it to understand the layout of the packet.
+
+First of all, we see that a first call to **d\_mmos::d\_message::write(void const\*, uint)** is made. In ASM, arguments are passed to a method in reverse order.  
+So we just have to look for the last two **PUSH** opcode and see what they contains. Here it is **PUSH 4** and **PUSH ESI**. So **PUSH 4** correponds to the *uint* argument and **PUSH ESI** corresponds to the *void const\** argument.  
+
+If you look at the three first lines, you can see that **ESI** is a pointer to the **d\_serializable** object. Actually this is the famous *this pointer* in C++. To be more precise, this is the address pointed by the *this* pointer, so the first field of our d\_serializable object. This is perfectly logical because the d\_serializable object contains the data which will be **serialized** to the network into *network packets* (transformed into a *d\_message* object). 
+
+Well understanding a little bit more templates here can be interesting. As you can see the d\_serializable class is templated with our message name. Actually this is the name of a **structure**. This means that each d\_serializable class is parameterized with the packet structure it will serialize. By studying the WriteMessage function it will become rather obvious that this structure is the first field of the d\_serializable class because as you just seen above, the data to write into the d\_message object comes from the first field of d\_serializable.
+
+So our ESI register points to the first field of our d\_serializable object, which means that ESI points to the first field of the C2S\_USER\_LOGIN structure. As we see that the second argument is the number **4**, it means that this first field is a DWORD (double word <=> 4 bytes), so either an int, an unsigned int or a float (or a pointer, but in a packet it would be strange). 
 
 
 
