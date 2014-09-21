@@ -84,10 +84,10 @@ S2C_WORLD_LOGIN {
   unknownCount1 * {
     DWORD unknown42
   }
-  DWORD unknownCount2
-  unknownCount2 * {
-    DWORD unknown43
-    BYTE unknown44
+  DWORD numLearnedSkills
+  numLearnedSkills * {
+    DWORD skillID
+    BYTE numSigilSlots
   }
   DWORD unknownCount3
   unknownCount3 * {
