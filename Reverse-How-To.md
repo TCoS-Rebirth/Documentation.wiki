@@ -9,6 +9,8 @@
 ## Tools
 - [OllyDbg](http://www.ollydbg.de/): Best to do dynamic analysis
 - [IDA Pro](https://www.hex-rays.com/products/ida/) (there is a free version): Best to do static analysis
+- [CFF Explorer](http://www.ntcore.com/exsuite.php): PE file (exe and dll on windows) explorer.
+- [LegendOfR4ndom tool page](http://thelegendofrandom.com): helpful tools are listed here
 
 ## Quick summary
 With IDA I do static analysis : Open SBPacket.dll in IDA, go in exports, ALT+T and search for PACKET\_NAME (S2C\_CS\_LOGIN for instance). You will find all the methods related to it (CTRL+T => next find). Look for the ReadMessage method and explore it. What does it read ? It will tell you the layout of the packet (but not the meaning of each field).
@@ -24,6 +26,24 @@ Then to perform dynamic analysis, I use Ollydbg. Breaking on the ReadMessage fun
 I recommend you to use a modified version of OllyDbg, like the one available on legend of r4ndom. (but I don't know why syntax highlighting does not work for me...).
 
 ##  Step by step: reversing the C2L\_USER\_LOGIN packet
+This step by step is for beginners so it tries to explain as much as possible what is going on at each step, so you can then do the same for other packets. That's why there is sometimes a lot of text to explain something which will seem obvious to someone who already did reverse engineering. If you are confortable with OllyDbg, IDA, C++ and dll, you can directly read the **Quick Summary** above section.
 ###Finding the interesting packet
-So, you just saw on the client logs that the client sends a packet with the ID "0" when you enter your login and your password. First things to do is to identify what this packet is
+So, you just saw on the client logs that the client sends a packet with the ID "0" when you enter your login and your password. First things to do is to identify what this packet is.  
+Open OllyDbg, load Sb\_client.exe but no need to run it.  
+Right-click on the assembly view, click on "**View->SBPacket.dll**". This will display the module **SBPacket.dll** on the assembly view (do not forget that you explore one module -dll file- at a time when you do things like search, search strings etc...).  
+
+Now **CTRL+F** and type **mov ax, 0** <== the number zero here is your packet ID, so if you were looking for the packet, let's say, 4, you would have put a 4 instead of 0. Click on **Find**.  
+Wait...what? OllyDbg finds nothing! Yes, as you will see, often in assembly to put zero in a register, the compiler does not use *MOV* but *XOR* instead. *XOR AX, AX* is the same thing as *MOV AX,0* because xoring a number with itself returns 0. As XOR is a little bit quicker than MOV compiler optimizes and use XOR. If you're looking for another number than zero, MOV will be used.
+ 
+Well so look for **XOR AX,AX**.  
+OllyDbg will show you where this assembly instruction is used. Luckily for us it is used only in the GetId() function of the d\_packet classes! So look on the left and you will see the function name.  
+Here it is **"?GetID@?$d_packet@UC2S\_TRAVEL\_CONNECT@@@d\_mmos@@SA?BGXZ"**. The name is mangled (I won't explain what it is, see the resources to read if you want to understand, or google for it ;) ). But that's not a big deal as we can see the packet name clearly, here **C2S\_TRAVEL\_CONNECT**.  
+
+***And here is an important thing:***
+
+As said in the general doc on this wiki, the prefix of a packet has a meaning, and C2S means *Client to Game Server*. We are on the login phase so we are talking with the login server. Well, it seems that this is not the packet we want... As you can see, TCoS in its code use a lot of templates. Templates in C++ are a big subject far beyond the scope of this tutorial. You just have to understand that TCoS programmers had the ability to write a method once (in object oriented programming we speak of *method* instead of *function*), and then use it with different "names". Actually this is more complex than that but you can go with this over simplification for this tutorial.  
+So here it means that the method **GetID** returning 0 has been written once for all the packets having the ID zero. As there are two servers, the login server and the game world server, it seems logic that packets for each start at index 0, that's why we can have two packets in SBPacket.dll with the ID 0. Sadly, OllyDBG shows only one of the functions (or at least I did not found how to make it display the others).
+
+To solve this problem, I use **IDA**. Open IDA and load **SBPacket.dll**. Wait for the analysis to finish. Then go to the **Export** section. Here you've got all the functions/methods that the dll expose to the outside world. Use **ALT+T** to open the find window, type the name of the previous packet (C2S\_TRAVEL\_CONNECT), ENTER, and then **CTRL+T** until you find the **GetID** method. Here you can see that IDA "demangles" the method's names. Double click on the method. It opens and *IDA-View* with assembly code. On the top of the assembly code, you can see the comments "**; Exported entry 1970 ...** etc. So you've got all the names this actual piece of code has. And you can see that this is also the name of the d\_packet<C2L\_USER\_LOGIN>::GetID() method!  
+Here you are, you've got your packet: **C2L\_USER\_LOGIN**. 
 
