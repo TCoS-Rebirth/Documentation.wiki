@@ -246,10 +246,14 @@ struct C2S_CS_CREATE_CHARACTER (various size)
 ``` cpp
 struct Item
 {
+  DWORD //DBID
+  DWORD //itemTypeID
+  BYTE
+  DWORD
+  DWORD //slot
   DWORD
   DWORD
   BYTE
-  DWORD x 4
   BYTE
   BYTE
   DWORD
