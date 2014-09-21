@@ -16,10 +16,7 @@ In etc/client/sb\_client.rc, modifie the line with
 
 # Packet Acquisition: approximative flow #
 ![alt text](GlobalLayout.png "Global workflow")
-*Note*: Beginning of guessing part based on observations of the dll assembly code and debug step by step.
-d\_mmos packet acquisition loop detect new message.
-According to the ID , calls a method in SB\_client.exe.
-*end of guessing*  
+
 The methods called in SB\_client makes the work of calling the ReadMessage<struct MessageType> and the "onBlablabla" callback related to it.  
 So by studying these methods, we should be able to understand the date wanted in the packet, and maybe even the *struct MessageType* layout.
 

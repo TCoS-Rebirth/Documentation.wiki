@@ -274,6 +274,23 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
   DWORD numItems;
   struct[numItems] Item;
 }; 
+```
+
+*Note:* The **characterAppearance** QWORD contains all the basics info about the character style. Which means:
+ - Race
+ - Gender
+ - Body shape
+ - Skin color
+ - Hair type
+ - Hair color
+ - Tattooes
+ - maybe voice id
+ - *I think* that's all
+ - 
+For what I've found for now, the first byte of the WORD contains lod3[0] (race+gender+body shape) and the second byte contains lod[1] (skin color + head type). But for the six bytes left, this is more complicated. It seems that we have to extract the data that is inside the lod0 and lod3 bytes to reorder it. For instance extract chest tattoo info and merge it with skin color part2 into one byte (I am not sure of that but it's an example).
+
+
+``` cpp
 
 struct C2L_CS_SELECT_CHARACTER
 {
