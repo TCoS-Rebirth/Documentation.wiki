@@ -26,8 +26,8 @@ Then to perform dynamic analysis, I use Ollydbg. Breaking on the ReadMessage fun
 I recommend you to use a modified version of OllyDbg, like the one available on legend of r4ndom. (but I don't know why syntax highlighting does not work for me...).
 
 ##  Step by step: reversing the C2L\_USER\_LOGIN packet
-[Finding the interesting packet][#finding-the-interesting-packet]  
-[Analyzing the packet layout][#analyzing-the-packet-layout]
+[Finding the interesting packet](#finding-the-interesting-packet)  
+[Analyzing the packet layout](#analyzing-the-packet-layout)
 
 This step by step is for beginners so it tries to explain as much as possible what is going on at each step, so you can then do the same for other packets. That's why there is sometimes a lot of text to explain something which will seem obvious to someone who already did reverse engineering. If you are confortable with OllyDbg, IDA, C++ and dll, you can directly read the **Quick Summary** above section.
 
