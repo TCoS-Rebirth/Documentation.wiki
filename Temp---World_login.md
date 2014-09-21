@@ -59,7 +59,7 @@ S2C_WORLD_LOGIN {
   DWORD unknown27
   DWORD unknown28
   DWORD unknown29
-  DWORD skillDeckDBID //skilldeck initialization, if previously saved in db (index)
+  DWORD unknown55
   BYTE unknown30
   BYTE unknown31
   BYTE unknown32
