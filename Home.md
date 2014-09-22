@@ -6,7 +6,7 @@ All reversing documented here is currently based on the client beta 0.9.
 --world universeID: bypass universe selection and ask for the universe with ID universeID  
 -- uc\_debugger: (check syntax) attach unreal engine debugger to the process. Sadly scripts files are not reachable.  
 --unreal\_log: seems to do nothing. Test  
---ipc //d_mmos, unknown
+--ipc //d_mmos, unknown  
 --wait_shutdown //d_mmos, unknown
 
 ### Encoding ###
