@@ -2,7 +2,7 @@
 All reversing documented here is currently based on the client beta 0.9.
 ### Sb\_client.exe arguments ###
 --show\_console: show the console displaying the log (you can also take control of the console and use some functions/load packages)  
---packet_log: enable logging of the packets sended et received  
+--packet_log: enable logging of the packets send and received  
 --world universeID: bypass universe selection and ask for the universe with ID universeID  
 -- uc\_debugger: (check syntax) attach unreal engine debugger to the process. Sadly scripts files are not reachable.  
 --unreal\_log: seems to do nothing. Test  
