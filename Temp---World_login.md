@@ -3,7 +3,7 @@ Raw:
 S2C_WORLD_LOGIN {
   struct Header
   DWORD unknown0 //must be 0
-  DWORD ActorID
+  DWORD ActorID //also: relevanceID
   DWORD unknown1 //could be AccountID (based on sdk hints), but not sure
   BYTE unknown2
   //pawnStream
