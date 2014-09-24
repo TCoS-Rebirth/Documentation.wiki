@@ -46,7 +46,7 @@ struct UniverseInfo {
 struct FVector
 {float x;  float y;  float z;}
 
-struct FRotator
+struct FRotator // http://wiki.beyondunreal.com/Legacy:Rotator
 {int x;  int y;  int z;}
 
 //See SBGame.dll::AGame_PlayerController::setBaseCharacterInfo
