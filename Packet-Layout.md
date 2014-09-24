@@ -255,21 +255,6 @@ struct C2S_CS_CREATE_CHARACTER (various size)
 ```  
 
 ``` cpp
-struct Item
-{
-  DWORD //DBID
-  DWORD //itemTypeID
-  BYTE
-  DWORD
-  DWORD //slot
-  DWORD
-  DWORD
-  BYTE
-  BYTE
-  BYTE
-  DWORD
-};
-
 struct S2C_CS_CREATE_CHARACTER_ACK (various size) 
 {
   struct PacketHeader header;
@@ -287,7 +272,7 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
   DWORD x 3;//WIP
   BYTE x 4; //WIP
   DWORD numItems;
-  struct[numItems] Item;
+  struct[numItems] SD_ITEM;
 }; 
 ```
 
