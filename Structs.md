@@ -38,23 +38,16 @@ struct UniverseInfo {
 
 ```
 
+## Character structures
 ***What is following is a work in progress (Saltiel).***
 
 ``` cpp
 
 struct FVector
-{
-  float x;
-  float y;
-  float z;
-}
+{float x;  float y;  float z;}
 
 struct FRotator
-{
-  int x;
-  int y;
-  int z;
-}
+{int x;  int y;  int z;}
 
 //See SBGame.dll::AGame_PlayerController::setBaseCharacterInfo
 struct SD_BASE_CHARACTER_INFO
@@ -64,19 +57,6 @@ struct SD_BASE_CHARACTER_INFO
   struct SD_CHARACTER_SHEET_DATA;
   int numItems;
   struct SD_ITEM[numItems];
-}
-
-struct SD_CHARACTER_SHEET_DATA
-{
-  int classID;
-  float FamePoints;
-  float PepPoints;
-  float Health;
-  int SelectedSkillDeckID;
-  byte  ExtraBodyPoints;
-  byte  ExtraMindPoints;
-  byte  ExtraFocusPoints;
-  byte  UnknwownByte;
 }
 
 //Similar to SBBase::UDB_Character (SDK SBBaseClasses.h line 2243)
@@ -95,4 +75,19 @@ struct SD_CHARACTER_DATA
   int FactionID;
   int LastUsedTimeStamp;
 }
+
+//Similar to SBBase::UDB_CharacterSheet (SDK SBBaseClasses.h line 2210)
+struct SD_CHARACTER_SHEET_DATA
+{
+  int classID;
+  float FamePoints;
+  float PepPoints;
+  float Health;
+  int SelectedSkillDeckID;
+  byte  ExtraBodyPoints;
+  byte  ExtraMindPoints;
+  byte  ExtraFocusPoints;
+  byte  UnknwownByte;
+}
+
 ```
