@@ -40,7 +40,7 @@ struct sv2cl_Item {
   DWORD unknown //0
   DWORD itemTypeID //=ID from resource
   BYTE EItemLocationType slot //see enums
-  DWORD locationID // if slot==inventory -> index, if slot==BodySlot -> enum EquipmentSlot
+  DWORD locationID // if slot==inventory -> index, if slot==BodySlot -> enum EquipmentSlot !careful, can place in wrong slot (game accepts that)
   DWORD unknown //instanceID?
   DWORD stackSize
   BYTE color1
