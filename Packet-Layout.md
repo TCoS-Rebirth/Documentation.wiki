@@ -131,6 +131,12 @@ struct C2S_WORLD_PRE_LOGIN_ACK (size = 1 DWORD)
   DWORD unknownDWord;// = 0; to investigate
 };  
 
+struct FameMap
+{
+  DWORD characterID;//Key
+  DWORD characterFame;//Value
+}
+
 struct S2C_CS_LOGIN (various size) 
 {
   struct PacketHeader header;
@@ -139,6 +145,8 @@ struct S2C_CS_LOGIN (various size)
   //Character data stuff if characters to send
   //This packet has to be reversed but does not seem to be very complicated
   //after having reversed the character creation phase.
+  DWORD fameMapSize;//=number of characters
+  struct FameMap[fameMapSize];
 };  
 
 struct C2S_CS_CREATE_CHARACTER (various size) 
