@@ -131,27 +131,24 @@ struct C2S_WORLD_PRE_LOGIN_ACK (size = 1 DWORD)
   DWORD unknownDWord;// = 0; to investigate
 };  
 
+``` 
+
+See the struct page for structs indicated in the following packet.
+
+``` cpp
+//Local struct for S2C_CS_LOGIN
 struct FameMap
 {
   DWORD characterID;//Key
   DWORD characterFame;//Value
 }
 
-struct CS_LOGIN_CHARACTER_DATA
-{
-  DWORD characterID;
-  struct SD_CHARACTER_DATA;
-}
-
 struct S2C_CS_LOGIN (various size) 
 {
   struct PacketHeader header;
   DWORD numCharacters;
-  DWORD unknownDword;
-  //Character data stuff if characters to send
-  //This packet has to be reversed but does not seem to be very complicated
-  //after having reversed the character creation phase.
-  DWORD fameMapSize;//=number of characters
+  struct SD_BASE_CHARACTER_INFO[numCharacters] charactersInfo;
+  DWORD fameMapSize;//=should be equal to numCharacters
   struct FameMap[fameMapSize];
 };  
 
