@@ -49,4 +49,69 @@ enum EquipmentSlot {
   ES_SLOTCOUNT ,
   ES_NO_SLOT 
 }
+
+enum EItemType {
+  IT_BodySlot ,
+  IT_JewelryRing ,
+  IT_JewelryNecklace ,
+  IT_JewelryQualityToken ,
+  IT_WeaponQualityToken ,
+  IT_SkillToken ,
+  IT_QuestItem ,
+  IT_Trophy ,
+  IT_ContainerSuitBag ,
+  IT_ContainerExtraInventory ,
+  IT_Resource ,
+  IT_WeaponOneHanded ,
+  IT_WeaponDoublehanded ,
+  IT_WeaponDualWielding ,
+  IT_WeaponRanged ,
+  IT_WeaponShield ,
+  IT_ArmorHeadGear ,
+  IT_ArmorLeftShoulder ,
+  IT_ArmorRightShoulder ,
+  IT_ArmorLeftGauntlet ,
+  IT_ArmorRightGauntlet ,
+  IT_ArmorChest ,
+  IT_ArmorBelt ,
+  IT_ArmorLeftThigh ,
+  IT_ArmorLeftShin ,
+  IT_ClothChest ,
+  IT_ClothLeftGlove ,
+  IT_ClothRightGlove ,
+  IT_ClothPants ,
+  IT_ClothShoes ,
+  IT_MiscellaneousTickets ,
+  IT_MiscellaneousKey ,
+  IT_MiscellaneousLabyrinthKey ,
+  IT_Recipe ,
+  IT_ArmorRightThigh ,
+  IT_ArmorRightShin ,
+  IT_ItemToken ,
+  IT_Consumable ,
+  IT_Broken 
+}
+
+enum EItemRarity {
+  IR_Trash ,
+  IR_Resource ,
+  IR_Common ,
+  IR_Uncommon ,
+  IR_Rare ,
+  IR_Ancestral ,
+  IR_Mumian 
+}
+
+enum EItemChangeNotification {
+  ICN_Added ,
+  ICN_Removed ,
+  ICN_RemovedByType ,
+  ICN_Moved ,
+  ICN_Swapped ,
+  ICN_Stacked ,
+  ICN_Used ,
+  ICN_Split ,
+  ICN_Painted ,
+  ICN_Attuned 
+}
 ```
