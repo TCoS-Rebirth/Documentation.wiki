@@ -11,10 +11,11 @@ All reversing documented here is currently based on the client beta 0.9.
 
 ### Encoding ###
 TCoS client encodes its strings in UTF16-LE.
+[Wiki info on UTF16-LE](http://en.wikipedia.org/wiki/UTF-16)
 
 ### Connect to custom login server ###
-In etc/client/sb\_client.rc, modifie the line with
-**client/net/login_addr** with desired IP and port.
+In etc/client/sb\_client.rc, modify the line with
+**client/net/login_addr = 87.249.97.4:22233 ** with the desired IP and port.
 
 # Packet Acquisition: approximative flow #
 
