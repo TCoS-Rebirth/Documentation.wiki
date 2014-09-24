@@ -137,11 +137,17 @@ struct FameMap
   DWORD characterFame;//Value
 }
 
+struct CS_LOGIN_CHARACTER_DATA
+{
+  DWORD characterID;
+  struct SD_CHARACTER_DATA;
+}
+
 struct S2C_CS_LOGIN (various size) 
 {
   struct PacketHeader header;
-  DWORD unknownDWord;//num characters I think
-  DWORD unknownDword;//must be 0 if previous one is 0
+  DWORD numCharacters;
+  DWORD unknownDword;
   //Character data stuff if characters to send
   //This packet has to be reversed but does not seem to be very complicated
   //after having reversed the character creation phase.
