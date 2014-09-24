@@ -93,8 +93,8 @@ It might be a good idea to actualy extract this data into a readable list
 161511 46 EffectsItemGP.ItemSigilEffects.Affinity_Rune_5
 
 /*
-Possible naming conventions:
-Quests: QT-QuestTopic, CT-ConversationTopic
+'Possible' naming conventions:
+Quests: QT-QuestTarget, CT-ConversationTopic
 */
 
 File tcos/data/static/descriptions.s
