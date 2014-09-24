@@ -92,6 +92,11 @@ It might be a good idea to actualy extract this data into a readable list
 161510 46 EffectsItemGP.ItemSigilEffects.Affinity_Soul_8
 161511 46 EffectsItemGP.ItemSigilEffects.Affinity_Rune_5
 
+/*
+Possible naming conventions:
+Quests: QT-QuestTopic, CT-ConversationTopic
+*/
+
 File tcos/data/static/descriptions.s
 
 Contains the strings needed ingame in the 7 available languages, including Kanji format ?
