@@ -36,6 +36,7 @@ struct UniverseInfo {
       var string Population;
 }
 
+//(Saltiel) this is the same struct as SD_ITEM (I suppose it's the "script name" of the struct)
 struct sv2cl_Item {
   DWORD unknown //0
   DWORD itemTypeID //=ID from resource
