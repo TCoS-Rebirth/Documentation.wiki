@@ -94,7 +94,7 @@ It might be a good idea to actualy extract this data into a readable list
 
 /*
 'Possible' naming conventions:
-Quests: QT-QuestTarget, CT-ConversationTopic
+Quests: QT-QuestTarget, CT-ConversationTopic, QC-QuestCondition
 */
 
 File tcos/data/static/descriptions.s
