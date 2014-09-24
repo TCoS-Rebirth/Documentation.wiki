@@ -103,7 +103,7 @@ S2C_WORLD_LOGIN {
   numQuests * {
     DWORD unknown49
     DWORD unknown50
-    DWORD questObjective //every number tested failed
+    DWORD questObjective //see static resources
     DWORD unknown51 //questState, actual value to be tested (some complete with 1)
   }
   DWORD unknownCount5
