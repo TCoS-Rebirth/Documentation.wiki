@@ -101,10 +101,10 @@ S2C_WORLD_LOGIN {
   }
   DWORD numQuests
   numQuests * {
-    DWORD unknown49 //may be QuestID
+    DWORD unknown49
     DWORD unknown50
     DWORD questObjective //every number tested failed
-    DWORD unknown51
+    DWORD unknown51 //questState, actual value to be tested (some complete with 1)
   }
   DWORD unknownCount5
   unknownCount5 * {
