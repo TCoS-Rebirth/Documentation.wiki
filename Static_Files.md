@@ -82,6 +82,7 @@ end array
 
 For version 1.0.5.1 the following data is present:
 It might be a good idea to actualy extract this data into a readable list
+//valoo: here it is: http://www.heijulien.de/files/SBReversed/resources.s.txt
 
 73361 records with data like:
 13 26 Editor.TrueTypeFontFactory
