@@ -120,4 +120,22 @@ enum ENPC_Category {
   ENPC_Wildlife ,
   ENPC_Boss 
 }
+
+enum EItemLocationType {
+  ILT_Unknown ,
+  ILT_Inventory ,
+  ILT_Equipment , //equip and place in slot
+  ILT_BodySlot , //equip but dont place (visual, probably for NPC's)
+  ILT_Item ,
+  ILT_Mail ,
+  ILT_Auction ,
+  ILT_Skill ,
+  ILT_Trade ,
+  ILT_BodySlotInventory ,
+  ILT_SendMail ,
+  ILT_ShopBuy ,
+  ILT_ShopSell ,
+  ILT_ShopPaint ,
+  ILT_ShopCrafting 
+}
 ```
