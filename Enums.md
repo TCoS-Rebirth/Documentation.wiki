@@ -114,4 +114,10 @@ enum EItemChangeNotification {
   ICN_Painted ,
   ICN_Attuned 
 }
+
+enum ENPC_Category {
+  ENPC_Human ,
+  ENPC_Wildlife ,
+  ENPC_Boss 
+}
 ```
