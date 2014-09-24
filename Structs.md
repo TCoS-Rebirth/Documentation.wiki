@@ -36,6 +36,20 @@ struct UniverseInfo {
       var string Population;
 }
 
+struct sv2cl_Item {
+  DWORD unknown //0
+  DWORD itemTypeID //=ID from resource
+  BYTE EItemLocationType slot //see enums
+  DWORD locationID // if slot==inventory -> index, if slot==BodySlot -> enum EquipmentSlot
+  DWORD unknown //instanceID?
+  DWORD stackSize
+  BYTE color1
+  BYTE color2
+  DWORD attuned // {0,1}
+  byte unknown
+  byte unknownNotification //0=popup, above = none, may be EItemChangedNotification (for re/moving..)
+}
+
 ```
 
 ## Character structures
