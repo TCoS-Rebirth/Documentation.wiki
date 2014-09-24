@@ -272,7 +272,7 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
   DWORD x 3;//WIP
   BYTE x 4; //WIP
   DWORD numItems;
-  struct[numItems] SD_ITEM;
+  struct SD_ITEM[numItems] items;
 }; 
 ```
 
