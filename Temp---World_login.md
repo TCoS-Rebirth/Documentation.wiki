@@ -7,7 +7,7 @@ S2C_WORLD_LOGIN {
   DWORD unknown1 //could be AccountID (based on sdk hints), but not sure
   BYTE unknown2
   //pawnStream
-    DWORD unknown3 //maybe something with struct CharacterIdentity?
+    DWORD unknown3
     DWORD unknown4
     DWORD unknown5
     DWORD unknown6
