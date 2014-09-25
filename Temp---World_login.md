@@ -19,7 +19,7 @@ S2C_WORLD_LOGIN {
     DWORD unknown10
     DWORD baseMoveSpeed //float - 2=normal
     DWORD unknown11 //some kind of flags (550 = green arrow (latency simulation maybe?)
-    DWORD visibility // {visble = , invisible = 1}
+    DWORD visibility // {visble = 0, invisible = 1}
   //pawnStream end
   //PlayerStatsStream
     DWORD famePoints //float
