@@ -53,7 +53,7 @@ S2C_WORLD_LOGIN {
   DWORD unknown22
   DWORD unknown23
   DWORD unknown24
-  DWORD unknown25 //0 = character sheet shows "Enclave", above = nothing (only tested a few)
+  DWORD Taxonomy faction // ->resourceID
   DWORD unknown26
   DWORD archeType // { rogue = 0, warrior = 1, spellcaster = 3 }
   DWORD unknown27
