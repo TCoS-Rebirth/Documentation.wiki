@@ -171,7 +171,7 @@ struct C2S_CS_CREATE_CHARACTER (various size)
   DWORD fixedSkill3ID;//Hack/slash/shoot
   DWORD customSkill1ID;//choosen by player
   DWORD customSkill2ID;//choosen by player
-  DWORD unknwownDword;//=41 it changes when the character has a shield (=43)
+  DWORD rangedWeaponId;//=41 it changes when the character has a shield (=43)
 };  
 ```
 
