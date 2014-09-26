@@ -47,12 +47,12 @@ S2C_WORLD_LOGIN {
   DWORD position_X //float
   DWORD position_Y //float
   DWORD position_Z //float //hawksmouth groundlevel ~ 6200
-  DWORD unknown21 //untested, most likely a Rotator http://wiki.beyondunreal.com/Legacy:Rotator#Rotator_Replication
+  DWORD unknown21
   DWORD money // in copper
   QWORD race //0 =humanM, 1 = daeviM..
-  DWORD unknown22
-  DWORD unknown23
-  DWORD unknown24
+  DWORD unknown22 //rotationX (all in Unreal units 32768 = 180°)
+  DWORD unknown23 //rotationY 
+  DWORD unknown24 //rotationZ
   DWORD Taxonomy faction // ->resourceID
   DWORD unknown26
   DWORD archeType // { rogue = 0, warrior = 1, spellcaster = 3 }
