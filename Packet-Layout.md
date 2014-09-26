@@ -55,7 +55,10 @@ statusCode possible values:
  - 1: Wrong client version
  - 2: Bad login or password
  - 3: Bad login or password (yes, the same)
- - above 3: to investigate!        
+ - 6: Failed to connect to spellborn network
+ - 8: This account has been banned
+ - 9: Account suspended
+ -10: Account waiting for email confirmation
     
 ``` cpp
 struct C2L_QUERY_UNIVERSE_LIST (empty) 
@@ -171,87 +174,94 @@ struct C2S_CS_CREATE_CHARACTER (various size)
   DWORD fixedSkill3ID;//Hack/slash/shoot
   DWORD customSkill1ID;//choosen by player
   DWORD customSkill2ID;//choosen by player
-  DWORD rangedWeaponId;//=41 it changes when the character has a shield (=43)
+  DWORD unknwownDword;//=41 it changes when the character has a shield (=43)
 };  
 ```
 
-*Note*: Lod0 Lod1 Lod2 Lod3 are byte arrays containing appearance information.  
-**WARNING**: I am not 100% sure of their layout, so it has to be verified.  
+*Note*: Lod0 Lod1 Lod2 Lod3 are packed structures with variables of different bit lengths, they always start with a dword size in bytes, the bytes should be read in reverse order in order to keep the order of the bits correct (i.e. where a variable crosses a byte boundary the lower bits of the var will be in a byte before the byte containing the upper bits, so reversing the order will allow you to use shift left on the whole structure to extract the variables).
+
+The layouts for Lod0-3 are listed below with variables appearing in the order they should be read (i.e. in LOD0, Voice ID appears first and is held in the 13th byte).
 
 ``` cpp
-/*LOD0 size = 13
-* [00] = glove left color 1
-* [01] = glove left color 2
-* [02] = glove right color 1
-* [03] = glove right color 2
-* [04] = gauntlet left color 1
-* [05] = gauntlet left color 2
-* [06] = gauntlet right color 1
-* [07] = gauntlet right color 2
-* [08] = tattoo chest + left arm (power of 16)
-* [09] = tattoo left arm + tatoo right arm
-* [10] = unknown (reserved for hood?)
-* [11] = unknown (reserved for hood?)
-* [12] = voice id
-*/
-	
-/*LOD1 size = 20
-* [00] = Pants color 1
-* [01] = pants colour 2 
-* [02] = shooes color 1
-* [03] = shooes color 2
-* [04] = helmet color 1
-* [05] = helmet color 2
-* [06] = left shoulder color 1
-* [07] = left shoulder color 2
-* [08] = right shoulder color 1
-* [09] = right shoulder color 2
-* [10] = belt color 1
-* [11] = belt color 2
-* [12] = Thigh left color 1
-* [13] = Thigh left color 2
-* [14] = thigh right color 1
-* [15] = thigh right color 2
-* [16] = shin left color 1
-* [17] = shin left color 2
-* [18] = shin right color 1
-* [19] = shin right color 2
-*/
-	
-	
-/*LOD2 size = 15
-* [00] = glove left type
-* [01] = glove right type + pants type
-* [02] = shooes type
-* [03] = helmet type
-* [04] = shoulder left + right type part 1
-* [05] = shoulder right type part 2 + gauntlet left part 1
-* [06] = gauntlet left part 2 + gauntlet right
-* [07] = belt type + thigh left type part 1
-* [08] = Thigh left type part 2 + thigh right part 1
-* [09] = thigh right part 2 + shin left
-* [10] = shin right + melee weapon part 1
-* [11] = melee weapon part 2
-* [12] = ranged weapon part 1
-* [13] = ranged weapon part 2
-* [14] = unknown dword (reserved for hood?)
-*/
-	
-/*LOD3 size = 10
-* [0] = Race+Gender+body 
-* 0 to 3 = skinny (human male, daevi male, human female, daevi female)
-* 4 to 7 = athletic (idem)
-* 8 to 11 = fat (idem)
-* [01] = skin color1 + headTypeID
-* [02] = skin color2 + hairType (power of 16)
-* [03] = hair type part 2 + hair color 1
-* [04] = hair color 2 + torso cloth
-* [05] = torso cloth color 1
-* [06] = torso cloth color 2
-* [07] = armor chest type + armor chest color 1
-* [08] = armor chest color 1 + armor chest color 2
-* [09] = armor chest color 2
-*/
+/*LOD0    Size = 13
+ *   8-bits  Voice ID
+ *   8-bits  unused
+ *   8-bits  unused
+ *   4-bits  unused
+ *   4-bits  Right Arm Tattoo (0 - 5)
+ *   4-bits  Left Arm Tattoo (0 - 5)
+ *   4-bits  Chest Tattoo (0 - 5)
+ *   8-bits  Right Gauntlet Colour 1
+ *   8-bits  Right Gauntlet Colour 2
+ *   8-bits  Left Gauntlet Colour 1
+ *   8-bits  Left Gauntlet Colour 2
+ *   8-bits  Right Glove Colour 1
+ *   8-bits  Right Glove Colour 2
+ *   8-bits  Left Glove Colour 1
+ *   8-bits  Left Glove Colour 2
+ */
+    
+/*LOD1    Size = 20
+ *   8-bits  Shin Right Colour 1
+ *   8-bits  Shin Right Colour 2
+ *   8-bits  Shin Left Colour 1
+ *   8-bits  Shin Left Colour 2
+ *   8-bits  Thigh Right Colour 1
+ *   8-bits  Thigh Right Colour 2
+ *   8-bits  Thigh Left Colour 1
+ *   8-bits  Thigh Left Colour 2
+ *   8-bits  Belt Colour 1
+ *   8-bits  Belt Colour 2
+ *   8-bits  Right Shoulder Colour 1
+ *   8-bits  Right Shoulder Colour 2
+ *   8-bits  Left Shoulder Colour 1
+ *   8-bits  Left Shoulder Colour 2
+ *   8-bits  Helmet Colour 1
+ *   8-bits  Helmet Colour 2
+ *   8-bits  Shoes Colour 1
+ *   8-bits  Shoes Colour 2
+ *   8-bits  Pants Colour 1
+ *   8-bits  Pants Colour 2
+ */
+  
+/*LOD2    Size = 15
+ *   8-bits  Unused
+ *   4-bits  Unused
+ *   8-bits  Ranged Weapon ID
+ *   6-bits  Shield ID
+ *   8-bits  Melee Weapon ID
+ *   6-bits  Shin Right
+ *   6-bits  Shin Left
+ *   6-bits  Thigh Right
+ *   6-bits  Thigh Left
+ *   6-bits  Belt
+ *   6-bits  Gauntlet Right
+ *   6-bits  Gauntlet Left
+ *   6-bits  Shoulder Right
+ *   6-bits  Shoulder Left
+ *   6-bits  Helmet
+ *   6-bits  Shoes
+ *   8-bits  Pants
+ *   6-bits  Glove right
+ *   6-bits  Glove left
+ */
+  
+/*LOD3    Size = 10 Bytes
+ *   1-Bit   Unused
+ *   8-bits  Chest Colour 1
+ *   8-bits  Chest Colour 2
+ *   6-bits  Chest Armour
+ *   8-bits  Torso Colour 1
+ *   8-bits  Torso Colour 2
+ *   8-bits  Torso
+ *   8-bits  Hair Colour
+ *   6-bits  Hair Style
+ *   8-bits  Body Colour
+ *   7-bits  Head Type
+ *   2-bits  Body Type
+ *   1-bit   Male = 0 Female = 1
+ *   1-bit   Human = 0 Daevi = 1
+ */
 ```  
 
 ``` cpp
