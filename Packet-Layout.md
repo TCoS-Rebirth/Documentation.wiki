@@ -259,18 +259,7 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
 {
   struct PacketHeader header;
   DWORD status;//0 = OK
-  DWORD characterId;
-  BYTE  isCharacterDead;
-  DWORD accountID;
-  DWORD charNameNumChars;
-  BYTE[charNameNumChars*2] characterName;
-  DWORD x 5; //WIP
-  QWORD characterAppareance; //Lod stuff layouted in a different way, WIP
-  DWORD x 5; // WIP
-  DWORD classId;
-  DWORD fameLevel;//To be verified
-  DWORD x 3;//WIP
-  BYTE x 4; //WIP
+  struct sd_base_character_info;//Filled with values from previous packet, reformatted
   DWORD numItems;
   struct SD_ITEM[numItems] items;
 }; 
