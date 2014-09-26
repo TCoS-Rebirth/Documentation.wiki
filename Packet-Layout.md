@@ -259,7 +259,7 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
 {
   struct PacketHeader header;
   DWORD status;//0 = OK
-  struct sd_base_character_info;//Filled with values from previous packet, reformatted
+  struct SD_BASE_CHARACTER_INFO characterInfo;//Filled with values from previous packet, reformatted
   DWORD numItems;
   struct SD_ITEM[numItems] items;
 }; 
