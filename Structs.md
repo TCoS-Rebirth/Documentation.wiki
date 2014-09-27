@@ -47,7 +47,7 @@ struct sv2cl_Item {
   DWORD stackSize
   BYTE color1
   BYTE color2
-  DWORD attuned // {0,1}
+  DWORD attuned // {0,1} // (Saltiel: in C++ attuned is a byte)
   byte unknown
   byte unknownNotification //0=popup, above = none, may be EItemChangedNotification (for re/moving..)
 }
@@ -108,15 +108,17 @@ struct SD_CHARACTER_SHEET_DATA
 
 struct SD_ITEM
 {
-  DWORD Unknown1;
-  int ItemId;
+  DWORD ItemId;
+  int ItemTypeId; (see enums?)
+  int CharacterId; //owner I suppose
   byte EItemLocationType;
   int LocationId;
-  DWORD Unknown2;
+  int LocationSlot; (see enum?)
   int StackSize;
+  byte Attuned;
   byte Colour1;
   byte Colour2;
-  int Attuned; 
+  int Serial; 
 }
 
 ```
