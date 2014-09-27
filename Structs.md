@@ -37,6 +37,7 @@ struct UniverseInfo {
 }
 
 //(Saltiel) this is the same struct as SD_ITEM (I suppose it's the "script name" of the struct)
+// but in SD_ITEM there are not the last two bytes
 struct sv2cl_Item {
   DWORD unknown //0
   DWORD itemTypeID //=ID from resource
@@ -103,6 +104,19 @@ struct SD_CHARACTER_SHEET_DATA
   byte  ExtraMindPoints;
   byte  ExtraFocusPoints;
   byte  UnknwownByte;
+}
+
+struct SD_ITEM
+{
+  DWORD Unknown1;
+  int ItemId;
+  byte EItemLocationType;
+  int LocationId;
+  DWORD Unknown2;
+  int StackSize;
+  byte Colour1;
+  byte Colour2;
+  int Attuned; 
 }
 
 ```
