@@ -70,7 +70,7 @@ struct SD_BASE_CHARACTER_INFO
   int characterID;
   struct SD_CHARACTER_DATA;
   struct SD_CHARACTER_SHEET_DATA;
-  int numItems;
+  int numItems; //accidental duplicate from SD_CHARACTER_SHEET?
   struct SD_ITEM[numItems];
 }
 
