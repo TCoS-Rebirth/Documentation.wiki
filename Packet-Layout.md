@@ -106,14 +106,15 @@ struct L2C_UNIVERSE_SELECTED_ACK (size = 1 DWORD)
 };
 ```
 
-*Note*: universePackageName is the name of the file in *data/universe* with the *SBU* sufixe removed from its name (I am not speeking of the extension but the sufix), and without the extension.  
+*Note*: universePackageName is the name of the file in *data/universes* with the *SBU* sufix removed from its name (I am not speeking of the extension but the sufix), and without the extension.
+For now it's Complete_Universe with length 17.  
 The *tkey* may be for "transport key" seems to be (not sure) a security allowing the game world to detect if a client did the login part before connecting to it. I think it works this way: the Login Server generate a *tkey* for  a given player when it tries to login, send this key to the game world (by storing it in a commune DB or whatever) and to the client through this packet. When the client log into the game world, it sends back the key, the game world check if the key is correct and allow connection or not.
 
 ``` cpp
 struct C2S_TRAVEL_CONNECT (size = 1 DWORD) 
 {
   struct PacketHeader header;
-  DWORD tkey; //the tkey the login server sended in the L2C_UNIVERSE_SELECTED_ACK packet
+  DWORD tkey; //the tkey value the login server has send in the L2C_UNIVERSE_SELECTED_ACK packet
 };
     
 struct S2C_WORLD_PRE_LOGIN (size = 2 DWORD) 
