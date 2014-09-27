@@ -57,8 +57,9 @@ statusCode possible values:
  - 3: Bad login or password (yes, the same)
  - 6: Failed to connect to spellborn network
  - 8: This account has been banned
- - 9: Account suspended
- -10: Account waiting for email confirmation
+ - 9: Account temporarily suspended, contact support
+ - 10: This account is waiting for email confirmation
+ - 11: Error during authentication, please try again
     
 ``` cpp
 struct C2L_QUERY_UNIVERSE_LIST (empty) 
