@@ -1,5 +1,5 @@
 Raw:
-<pre></code>
+```cpp
 S2C_WORLD_LOGIN {
   struct Header
   DWORD unknown0 //must be 0
@@ -116,4 +116,4 @@ S2C_WORLD_LOGIN {
   }
   DWORD playerGroup //0 = player, 1 = error, above = GameMaster
 }
-</code></pre>
+```
