@@ -39,7 +39,8 @@ S2C_WORLD_LOGIN {
     DWORD numEffects
     DWORD effect * numEffects
   //playerEffectsStream end
-  DWORD unknown18
+//SD_BASE_CHARACTER_INFO ?
+  DWORD unknown18 //<= Begininning of SD_CHARACTER_DATA
   BYTE unknown19
   DWORD unknown20
   DWORD Length_name
@@ -54,8 +55,8 @@ S2C_WORLD_LOGIN {
   DWORD unknown23 //rotationY 
   DWORD unknown24 //rotationZ
   DWORD Taxonomy faction // ->resourceID
-  DWORD unknown26
-  DWORD archeType // { rogue = 0, warrior = 1, spellcaster = 3 }
+  DWORD unknown26 // <= END of SD_CHARACTER_DATA
+  DWORD archeType // { rogue = 0, warrior = 1, spellcaster = 3 } <= SD_CHARACTER_SHEET_DATA ?
   DWORD unknown27
   DWORD unknown28
   DWORD unknown29
@@ -63,7 +64,8 @@ S2C_WORLD_LOGIN {
   BYTE unknown30
   BYTE unknown31
   BYTE unknown32
-  BYTE unknown33
+  BYTE unknown33 // <= END of SD_CHARACTER_SHEET_DATA?
+// END OF SD_BASE_CHARACTER_INFO ?
   //items
   DWORD numItems
   numItems * {
