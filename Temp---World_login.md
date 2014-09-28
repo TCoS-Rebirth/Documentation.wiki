@@ -65,7 +65,6 @@ S2C_WORLD_LOGIN {
   BYTE unknown31
   BYTE unknown32
   BYTE unknown33 // <= END of SD_CHARACTER_SHEET_DATA?
-// END OF SD_BASE_CHARACTER_INFO ?
   //items
   DWORD numItems
   numItems * {
@@ -81,6 +80,7 @@ S2C_WORLD_LOGIN {
     BYTE unknown40
     DWORD unknown41
   }
+// END OF SD_BASE_CHARACTER_INFO ?
   /*
   DWORD unknownCount1
   unknownCount1 * {
