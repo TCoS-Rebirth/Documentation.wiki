@@ -49,7 +49,6 @@ struct sv2cl_Item {
   BYTE color2
   DWORD attuned // {0,1} // (Saltiel: in C++ attuned is a byte)
   byte unknown
-  byte unknownNotification //0=popup, above = none, may be EItemChangedNotification (for re/moving..)
 }
 
 ```
