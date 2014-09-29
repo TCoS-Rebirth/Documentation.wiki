@@ -1,7 +1,8 @@
 This is how the client processes the Creation of Characters.
 I left out a few delegate properties and constants.
 
-`function CheckInput ()
+```
+function CheckInput ()
 {
   local string lName;
   local bool IsValid;
@@ -147,4 +148,4 @@ function bool TextChanged ( editBox)
   CheckInput();
   return True;
 }
-`
+```
