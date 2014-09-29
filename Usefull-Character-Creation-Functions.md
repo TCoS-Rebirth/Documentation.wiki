@@ -8,7 +8,7 @@ function CheckInput ()
   local bool IsValid;
 
   lName = GUI_EditBox(mComponents[0]).GetText();
-  IsValid = IsValidName(lName); // 0x0000002C : 0x001C
+  IsValid = IsValidName(lName);
   if (! lName != GUI_EditBox(mComponents[0]).GetText() ) goto JL0069;
   GUI_EditBox(mComponents[0]).SetText(lName);
   if (! IsValid ) goto JL00A4;
@@ -67,7 +67,7 @@ function HandleCharacterCreationResult (bool aSuccess, string aMessage)
   SetProgress(100);
   GUI_Label(mComponents[4]).SetText(Class'SBGuiStrings'.Default.Success_.Text);
   mStatus.SetText(Class'SBGuiStrings'.Default.Your_new_character_has_been_created_successfully__.Text);
-  goto JL00AB; // 0x0000005E : 0x006A
+  goto JL00AB; 
   GUI_Label(mComponents[4]).SetText(Class'SBGuiStrings'.Default.Failed_.Text);
   mStatus.SetText(aMessage);
   mComponents[6].SetEnabled(True);
@@ -127,7 +127,7 @@ function SetProgress (int Progress)
 {
   if (! Progress == 100 ) goto JL0032;
   GUI_Bar(mComponents[5]).SetProgress(Progress,100.0);
-  goto JL005A; // 0x0000003F : 0x002F
+  goto JL005A;
   GUI_Bar(mComponents[5]).SetProgressTarget(Progress,100.0,2.0);
 }
 function SetSelectedClass (int aClass)
