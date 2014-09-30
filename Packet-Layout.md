@@ -189,7 +189,7 @@ The layouts for Lod0-3 are listed below with variables appearing in the order th
  *   8-bits  Voice ID
  *   8-bits  unused
  *   8-bits  unused
- *   4-bits  unused
+ *   4-bits  unused (Fourth tattoo in code=> head tattoo?)
  *   4-bits  Right Arm Tattoo (0 - 5)
  *   4-bits  Left Arm Tattoo (0 - 5)
  *   4-bits  Chest Tattoo (0 - 5)
@@ -259,7 +259,8 @@ The layouts for Lod0-3 are listed below with variables appearing in the order th
  *   8-bits  Hair Colour
  *   6-bits  Hair Style
  *   8-bits  Body Colour
- *   7-bits  Head Type
+ *   1-bit   DisplayLogo
+ *   6-bits  Head Type
  *   2-bits  Body Type
  *   1-bit   Male = 0 Female = 1
  *   1-bit   Human = 0 Daevi = 1
@@ -273,23 +274,6 @@ struct S2C_CS_CREATE_CHARACTER_ACK (various size)
   DWORD status;//0 = OK
   struct SD_BASE_CHARACTER_INFO characterInfo;//Filled with values from previous packet, reformatted
 }; 
-```
-
-*Note:* The **characterAppearance** QWORD contains all the basics info about the character style. Which means:
- - Race
- - Gender
- - Body shape
- - Skin color
- - Hair type
- - Hair color
- - Tattooes
- - maybe voice id
- - *I think* that's all
-
-For what I've found for now, the first byte of the WORD contains lod3\[0\] (race+gender+body shape) and the second byte contains lod\[1\] (skin color + head type). But for the six bytes left, this is more complicated. It seems that we have to extract the data that is inside the lod0 and lod3 bytes to reorder it. For instance extract chest tattoo info and merge it with skin color part2 into one byte (I am not sure of that but it's an example).
-
-
-``` cpp
 
 struct C2L_CS_SELECT_CHARACTER (size = 4 bytes)
 {
