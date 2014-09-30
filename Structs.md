@@ -92,8 +92,8 @@ struct SD_CHARACTER_DATA
 }
 ```
 Appearance Part 1 & 2 viewed as a QWORD (bit per bit, beginning with MSB ending with LSB):  
-	0	0	HairType	HairType	HairType	HairType	HairType	HairType	Voice	Voice	Voice	Voice	0	0	0	0	0	0	0	0	0	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	Tattoo3	Tatto3	Tattoo3	(Appearance Part 2
-	Tattoo3	Tattoo2	Tattoo2	Tatto2	Tattoo2	Tattoo1	Tattoo1	Tattoo1	Tattoo1	Tattoo0	Tattoo0	Tattoo0	Tattoo0	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	DisplayLogo	Head	Head	Head	Head	Head	Head	Body	Body	Gender	Race	(Appearance Part 1) (LSB)
+	0	0	HairType	HairType	HairType	HairType	HairType	HairType	Voice	Voice	Voice	Voice	0	0	0	0	0	0	0	0	0	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	HairColor	Tattoo3	Tatto3	Tattoo3	*(Was Appearance Part 2)*
+	Tattoo3	Tattoo2	Tattoo2	Tatto2	Tattoo2	Tattoo1	Tattoo1	Tattoo1	Tattoo1	Tattoo0	Tattoo0	Tattoo0	Tattoo0	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	BodyColor	DisplayLogo	Head	Head	Head	Head	Head	Head	Body	Body	Gender	Race	*(Was Appearance Part 1)* (LSB)
 
 
 ``` cpp
