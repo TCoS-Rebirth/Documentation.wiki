@@ -310,3 +310,4 @@ struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENTWITHPYSICS (size = 30)
   byte FrameID;//start at 0 and increase each packet until 255, then restart at 0 etc
 }
 ```
+*Note:* The FrameID in these two last messages are synchronized. Meaning that the same player sending first a UpdateMovement with a FrameID of 1, if it then send a UpdateMovementWithPhysics, the FrameID will be of 2.
