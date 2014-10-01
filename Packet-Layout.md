@@ -291,11 +291,12 @@ struct S2C_CS_SELECT_CHARACTER_ACK (size = 4 bytes)
 *Note*: The status in the selected ack packet is strange. Can't find what to put in it. It may be a checksum... The value '2' display a specific error messages but all the other values I have tried display the same generic error message.
 
 ``` cpp
-struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENT
+struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENT (size = 29)
 {
   struct PacketHeader header;
-  DWORD Unknown;
+  DWORD Unknown1;
   struct FVector position;
   struct FVector direction;
+  byte Unknown2;
 }
 ```
