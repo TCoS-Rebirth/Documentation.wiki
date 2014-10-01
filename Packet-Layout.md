@@ -284,11 +284,11 @@ struct C2L_CS_SELECT_CHARACTER (size = 4 bytes)
 struct S2C_CS_SELECT_CHARACTER_ACK (size = 4 bytes)
 {
   struct PacketHeader header;
-  DWORD status;//mysterious 32 bits
+  int errorCode; // only 2 has a special value 
 };
 ```
 
-*Note*: The status in the selected ack packet is strange. Can't find what to put in it. It may be a checksum... The value '2' display a specific error messages but all the other values I have tried display the same generic error message.
+*Note*: The S2C_CS_SELECT_CHARACTER_ACK packet is send only if there is an error. If there is no error, you can directly send a world prelogin then a world login packet.
 
 ``` cpp
 struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENT (size = 29)
