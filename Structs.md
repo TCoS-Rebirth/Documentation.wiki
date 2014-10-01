@@ -62,7 +62,7 @@ struct FVector
 {float x;  float y;  float z;}
 
 struct FRotator // http://wiki.beyondunreal.com/Legacy:Rotator
-{int x;  int y;  int z;}
+{int x;  int y;  int z;}  //Pitch, Yaw, Roll 
 
 //See SBGame.dll::AGame_PlayerController::setBaseCharacterInfo
 struct SD_BASE_CHARACTER_INFO
@@ -125,5 +125,22 @@ struct SD_ITEM
   byte Colour2;
   int Serial; 
 }
+
+Other Structs often used in Unreal:
+
+struct FVector
+{float x;  float y;  float z;}
+
+struct FPlane // also known as Quat
+{float x;  float y;  float z; float w;}
+
+struct FRotator
+{int Pitch; int Yaw; int Roll;}
+
+struct FRange
+{float Min; float Max;}
+
+struct FRangeVector
+{float Range_x; float Range_y; float Range_z;}
 
 ```
