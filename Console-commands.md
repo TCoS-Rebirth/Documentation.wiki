@@ -42,4 +42,4 @@ This is what I found so far:
 
 ## F
 
-and the rest not explored yet
+and the rest not explored yet //valoo: just type ? <enter>
