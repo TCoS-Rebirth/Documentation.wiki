@@ -6,13 +6,9 @@ S2C_WORLD_LOGIN {
   DWORD ActorID //also: relevanceID
   DWORD unknown1 //could be AccountID (based on sdk hints), but not sure
   BYTE unknown2
-  //pawnStream
-    DWORD unknown3
-    DWORD unknown4
-    DWORD unknown5
-    DWORD unknown6
-    DWORD unknown7
-    DWORD unknown8
+  //pawnStream <=> PawnLoginStream (see S2C_GAME_PLAYERPAWN_LOGIN_STREAM packet)
+    FVector NetVelocity;
+    FVector NetLocation;
     BYTE physicsType //1 = walking/normal, 4= flying...
     BYTE unknown9
     BYTE epawnState pawnState //ePawnState { NONE = 0, ALIVE = 1, DEATH = 2 }
