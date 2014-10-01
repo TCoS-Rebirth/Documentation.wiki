@@ -10,11 +10,12 @@ Once the client has started you can take active control over the console by sele
 Good to know is the fact that once you type in a letter like an 'a' and press the TAB key it'll give you the possible commands known for this letter.
 
 Typing a ? will give you this hint:
+
 console v0.1
-    - use TAB to auto complete path~, variable~ and function names
-    - view a variable value by entering: fullvarname
-    - set a variable value by entering: fullvarname=newvalue
-    - execute a function by entering fullfuncname(p1,p2,p3,...)
+- use TAB to auto complete path~, variable~ and function names
+- view a variable value by entering: fullvarname
+- set a variable value by entering: fullvarname=newvalue
+- execute a function by entering fullfuncname(p1,p2,p3,...)
 
 Typing the Tab key followed by Enter gives the known commands:
 
@@ -23,7 +24,7 @@ Typing the Tab key followed by Enter gives the known commands:
 - asserts
 - actor_inspect( Only gives warning message: No support outside win32 dev build.
 - actor_list( Usefull one !
-- actor_stats( Just a general info
+- actor_stats( Just some general info
 
 ## B
 - Break
