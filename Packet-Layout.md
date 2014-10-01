@@ -297,6 +297,16 @@ struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENT (size = 29)
   DWORD Unknown1;
   struct FVector position;
   struct FVector direction;
-  byte Counter;//start at 0 and increase each packet until 255, then restart at 0 etc
+  byte FrameID;//start at 0 and increase each packet until 255, then restart at 0 etc
+}
+
+struct C2S_GAME_PLAYERPAWN_CL2SV_UPDATEMOVEMENTWITHPYSICS (size = 30)
+{
+  struct PacketHeader header;
+  DWORD Unknown1;
+  struct FVector position;
+  struct FVector direction;
+  byte Physics;
+  byte FrameID;//start at 0 and increase each packet until 255, then restart at 0 etc
 }
 ```
