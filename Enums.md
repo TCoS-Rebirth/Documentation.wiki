@@ -13,6 +13,14 @@ enum eLoginRequestResult {
   LRR_DISABLED_ACCOUNT 
 }
 
+enum ECamOrientation {
+  CAMORIENT_None = 0,
+  CAMORIENT_LookAtActor = 1,
+  CAMORIENT_FacePath = 2,
+  CAMORIENT_Interpolate = 3,
+  CAMORIENT_Dolly = 4
+}
+
 enum EPawnStates {
   PS_NONE ,
   PS_ALIVE ,
