@@ -23,7 +23,7 @@ S2C_WORLD_LOGIN {
     DWORD unknown13
     BYTE remainingAttributePoints
     DWORD currentHealth //float
-    BYTE cameraMode //enum: eCamOrientation
+    BYTE eCamOrientation cameraMode // see enums
     DWORD moveSpeed //[1..100]
     struct CharacterStatsRecord characterStats //see Structs
   //playerStatsStream end
