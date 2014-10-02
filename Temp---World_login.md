@@ -23,7 +23,7 @@ S2C_WORLD_LOGIN {
     DWORD unknown13
     BYTE remainingAttributePoints
     DWORD currentHealth //float
-    BYTE unknown14 //0 = normal,1 = camera recenters, 2 only jump/freecam, above = recenters, no control/buggy movement, maybe it's enum ECamOrientation
+    BYTE cameraMode //enum: eCamOrientation
     DWORD moveSpeed //[1..100]
     struct CharacterStatsRecord characterStats //see Structs
   //playerStatsStream end
