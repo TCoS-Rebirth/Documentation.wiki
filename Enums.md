@@ -125,7 +125,7 @@ enum EItemLocationType {
   ILT_Unknown ,
   ILT_Inventory ,
   ILT_Equipment , //equip and place in slot
-  ILT_BodySlot , //equip but dont place (visual, probably for NPC's)
+  ILT_BodySlot , //equip but dont place (visual, probably for NPC's), in World_Login it's the other way round o_O?
   ILT_Item ,
   ILT_Mail ,
   ILT_Auction ,
