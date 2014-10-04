@@ -20,12 +20,8 @@ struct S2C_NPC_ADD {
   BYTE unknown4
   int targetID
   FVector netFocusLoc //mNetFocusLocation
-  { //mDefaultRotation 
-    DWORD unknown5
-    DWORD unknown6
-    DWORD unknown7
-  }
-      //Characterstream?
+  Rotator defaultRot //mDefaultRotation 
+  //Characterstream?
   BYTE ePawnState pawnState
   DWORD unknown8
   float baseMoveSpeed
