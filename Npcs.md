@@ -28,7 +28,7 @@ struct S2C_NPC_ADD {
       //Characterstream?
   BYTE ePawnState pawnState
   DWORD unknown8
-  DWORD unknown9 //baseMoveSpeed?
+  float baseMoveSpeed
   DWORD unknown10
   int visibility
   int shiftableTypeID // shiftableAppearance
