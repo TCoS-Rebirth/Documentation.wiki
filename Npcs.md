@@ -61,5 +61,5 @@ struct S2R_GAME_NPCPAWN_SV2REL_STOPMOVEMENT {
 
 <code></pre>
 
-move is sent once followed by a stopmove, when the serverpawn arrives at the destination, or a player talks to the npc or....
-movementFlag determines client side movementspeed of the npc, so the real speedin units/s needs to be found (for the server) to keep client/server in sync
+move is sent once, followed by a stopmove, when the serverpawn arrives at the destination, or a player talks to the npc or....
+movementFlag determines client side movementspeed of the npc, so the real speed in units/s needs to be found (for the server) to keep client/server in sync
