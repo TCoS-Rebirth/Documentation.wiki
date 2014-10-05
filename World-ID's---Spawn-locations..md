@@ -5,7 +5,7 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
     public static readonly int CHARACTER_SELECTION_ID = 1;
 
     //Parliament
-    public static readonly int PT_HAWKSMOUTH_ID = 100;
+    public static readonly int PT_HAWKSMOUTH_ID = 100; //new FVector (-15102.36f, -7615.43f, 8004.88f);
     public static readonly int PT_ALDENVAULT_ID = 101;
     public static readonly int PT_SORROWMIST_ID = 102;
     public static readonly int PT_BRIGHTVALE_ID = 103;
