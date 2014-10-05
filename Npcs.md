@@ -24,7 +24,7 @@ struct S2C_NPC_ADD {
   //Characterstream?
   BYTE ePawnState pawnState
   DWORD unknown8
-  float baseMoveSpeed
+  DWORD unknown9
   DWORD unknown10
   int visibility
   int shiftableTypeID // shiftableAppearance
@@ -43,4 +43,23 @@ struct S2C_NPC_ADD {
     int effectID //should be
   }
 
+struct S2R_GAME_NPCPAWN_SV2REL_FOCUSLOCATION {
+  int actorID
+  FVector focusPoint
+}
+
+struct S2R_GAME_NPCPAWN_SV2REL_MOVE {
+  int actorID
+  byte ENPCMovementFlags movementFlag
+  FVector destination
+}
+
+struct S2R_GAME_NPCPAWN_SV2REL_STOPMOVEMENT {
+  int actorID
+  FVector position
+}
+
 <code></pre>
+
+move is sent once followed by a stopmove, when the serverpawn arrives at the destination, or a player talks to the npc or....
+movementFlag determines client side movementspeed of the npc, so the real speedin units/s needs to be found (for the server) to keep client/server in sync
