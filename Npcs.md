@@ -64,6 +64,11 @@ struct C2S_GAME_PLAYERCONVERSATION_CL2SV_INTERACT {
   int targetID
 }
 
+struct C2S_GAME_PLAYERCONVERSATION_CL2SV_REACT{
+  int actorID
+  int targetID
+}
+
 <code></pre>
 
 Move is sent once, followed by a stopmove, when a player talks to the npc or similar events.
