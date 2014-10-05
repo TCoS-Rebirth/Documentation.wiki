@@ -64,4 +64,6 @@ struct S2R_GAME_NPCPAWN_SV2REL_STOPMOVEMENT {
 Move is sent once, followed by a stopmove, when a player talks to the npc or similar events.
 movementFlag determines client side movementspeed of the npc, so the real speed in units/s needs to be found (for the server) to keep client/server in sync
 
+// for the player it looks like (baseMovespeed * moveSpeedModifier)/s
+
 Also: it's possible that the npc gets stuck in the ground. In this case the client will print an error to the console and teleport that npc directly to his destination
