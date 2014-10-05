@@ -59,6 +59,11 @@ struct S2R_GAME_NPCPAWN_SV2REL_STOPMOVEMENT {
   FVector position
 }
 
+struct C2S_GAME_PLAYERCONVERSATION_CL2SV_INTERACT {
+  int actorID // (the player)
+  int targetID
+}
+
 <code></pre>
 
 Move is sent once, followed by a stopmove, when a player talks to the npc or similar events.
