@@ -82,7 +82,7 @@ end array
 
 For version 1.0.5.1 the following data is present:
 It might be a good idea to actualy extract this data into a readable list
-//valoo: here it is: http://www.heijulien.de/files/SBReversed/resources.s.zip
+//valoo: here it is: https://www.dropbox.com/s/p04sum5xq8cozw7/resources.s.zip?dl=0
 
 73361 records with data like:
 13 26 Editor.TrueTypeFontFactory
