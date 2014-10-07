@@ -78,20 +78,20 @@ S2C_WORLD_LOGIN {
   }
 // END OF SD_BASE_CHARACTER_INFO ?
   /*
-  DWORD unknownCount1
+  DWORD unknownCount1 // must be 1
   unknownCount1 * {
-    DWORD unknown42
+    DWORD unknown42 // something with skilldeckID, must be 0
   }
   DWORD numLearnedSkills
   numLearnedSkills * {
     DWORD skillID
     BYTE numSigilSlots
   }
-  DWORD unknownCount3
-  unknownCount3 * {
-    DWORD unknown45
-    DWORD unknown46
-    BYTE unknown47
+  int numSkilldeckSkills
+  numSkilldeckSkills * {
+    int unknown45 //probably skilldeckID, must be 0
+    int skillID
+    byte deckSlot (0-29, i.e. 5 = second row, first slot)
   }
   DWORD unknownCount4
   unknownCount4 * {
