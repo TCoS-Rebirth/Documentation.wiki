@@ -14,8 +14,8 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
 
     //Quarterstone
     public static readonly int QS_ORACLE_ID   = 200;   
-    public static readonly int QS_MINES_ID    = 201;
-    public static readonly int QS_GREEN_ID    = 202;
+    public static readonly int QS_MINES_ID    = 201; //new FVector(3944.00f, 5092.00f, 7882.40f);
+    public static readonly int QS_GREEN_ID    = 202; //new FVector(6219.80f,-10954.58f, -318.21f);
     public static readonly int QS_ARENA_ID    = 203;
     public static readonly int QS_FOUNTAIN_ID = 204;
     public static readonly int QS_STATUE_ID   = 205;
@@ -31,7 +31,7 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
 
     //Mount of Heroes
     public static readonly int MH_NORTH_ID        = 400;
-    public static readonly int MH_MINES_ID        = 401;
+    public static readonly int MH_MINES_ID        = 401; //new FVector(50126.61f, 18720.74f, 3251.30f);
     public static readonly int MH_SOUTH_ID        = 402;
     public static readonly int MH_SCOUREDHILLS_ID = 403;
 
