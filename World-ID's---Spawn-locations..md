@@ -41,13 +41,13 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
     public static readonly int DS_HORATUSHOPE_ID    = 603;
 
     //Atheneum Vaults    
-    public static readonly int IA_VAULT_LVL10_ID = 1000;
-    public static readonly int IA_VAULT_LVL15_ID = 1001;
-    public static readonly int IA_VAULT_LVL25_ID = 1002;
-    public static readonly int IA_VAULT_LVL35_ID = 1003;
-    public static readonly int IA_VAULT_LVL45_ID = 1004;
-    public static readonly int IA_VAULT_LVL50_ID = 1005;
-
+    public static readonly int IA_VAULT_LVL10_ID    = 1000;
+    public static readonly int IA_VAULT_LVL15_ID    = 1001;
+    public static readonly int IA_VAULT_LVL25_ID    = 1002;
+    public static readonly int IA_VAULT_LVL35_ID    = 1003;
+    public static readonly int IA_VAULT_LVL45_ID    = 1004;
+    public static readonly int IA_VAULT_LVL50_ID    = 1005;
+    public static readonly int IA_ANCESTRALFORGE_ID = 1006;
 
     //Arena's
     public static readonly int IA_ARENA_TYPE1_MAP01_ID = 1500; // new FVector (1682, -12438, 5455);
@@ -59,16 +59,16 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
 
     public static readonly int DS_SHARDSHIPQUESTS_ID = 2000;
 
-    public static readonly int DS_SHARDSHIPTRAVEL_SHORT_ID = 3000;
+    public static readonly int DS_SHARDSHIPTRAVEL_SHORT_ID  = 3000;
     public static readonly int DS_SHARDSHIPTRAVEL2_SHORT_ID = 3001;
 
-    public static readonly int IA_EXARCHYON_ID       = 4000; // new FVector (10000, 10000, 10000);
-    public static readonly int IA_TOTA_ID            = 4001;
-    public static readonly int IA_CITADELOFAIL_ID    = 4002;
-    public static readonly int AQ_ORMOBURU_ID        = 4003;
+    public static readonly int IA_EXARCHYON_ID         = 4000; // new FVector (10000, 10000, 10000);
+    public static readonly int IA_TOTA_ID              = 4001;
+    public static readonly int IA_CITADELOFAIL_ID      = 4002;
+    public static readonly int AQ_ORMOBURU_ID          = 4003;
     public static readonly int IA_CHAMBEROFWHISPERS_ID = 4004;
-    public static readonly int AQ_DAF_CAMP_ID        = 4005;
-    public static readonly int IA_ANCESTRAL_FORGE_ID = 4006;
+    public static readonly int AQ_DAF_CAMP_ID          = 4005;
+    public static readonly int IA_ANCESTRAL_FORGE_ID   = 4006;
 
     public static readonly int GM_SHARD_ID = 7000; //  new FVector (1254,4140,2079);
     
