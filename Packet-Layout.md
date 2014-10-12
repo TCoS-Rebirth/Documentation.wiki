@@ -126,7 +126,7 @@ struct S2C_WORLD_PRE_LOGIN (size = 2 DWORD)
 };
 ```
 
-*Note*: the *worldId* is the ID identifying the map to load. 1 is CharacterSelection.sbw, and then beginning to 100 (PT_Hawksmouth) are the others ID. To find new ids you can send in a loop this message with a lot of world ID and see in the logs which ones actually load a map.
+*Note*: the *worldId* is the ID identifying the map to load. 1 is CharacterSelection.sbw, and then beginning to 100 (PT_Hawksmouth) are the other IDs. See the wiki page world IDs and spawn locations to load other maps.
 
 ``` cpp
 
