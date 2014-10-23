@@ -1,5 +1,32 @@
 
-**From "engine.u":**
+**From "SBGame.u":**
+
+```
+//==============================================================================
+//  Content_Event
+//==============================================================================
+
+class Content_Event extends Content_Type
+    native
+    abstract
+    collapsecategories
+    editinlinenew
+  ;
+
+
+  native function GetActorRelations(Actor aSource,out array<ActorRelation> oRelations);
+
+
+  event sv_Execute(Game_Pawn aObject,Game_Pawn aSubject) {
+  }
+
+
+  event bool sv_CanExecute(Game_Pawn aObject,Game_Pawn aSubject) {
+    return True;                                                                
+  }
+```
+
+**From "Engine.u":**
 
 ```
 //==============================================================================
