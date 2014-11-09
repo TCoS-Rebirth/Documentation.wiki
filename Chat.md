@@ -14,3 +14,15 @@ struct S2C_GAME_CHAT_SV2CL_ONMESSAGE {
 }
 
 </code></pre>
+
+ChanelID's
+
+0  -  Local
+1  -  Zone
+2  -  Trade
+3  -  Party
+4  -  Guild
+5  -  Whisper
+7  -  System message (yellow text)
+8  -  System popup
+
