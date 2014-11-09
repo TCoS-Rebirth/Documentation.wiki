@@ -15,6 +15,7 @@ struct S2C_GAME_CHAT_SV2CL_ONMESSAGE {
 
 </code></pre>
 
+<pre><code>
 ChanelID's
 
 0  -  Local
@@ -25,4 +26,4 @@ ChanelID's
 5  -  Whisper
 7  -  System message (yellow text)
 8  -  System popup
-
+</pre></code>
