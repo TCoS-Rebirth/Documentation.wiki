@@ -39,6 +39,7 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
     public static readonly int DS_RAWHEADLANDING_ID = 600;
     public static readonly int DS_SILENTCHILD_ID    = 602;
     public static readonly int DS_HORATUSHOPE_ID    = 603;
+    public static readonly int DS_ATHENAEUM_ID      = 604; //new FVector(13286.81f, 52277.96f, -30950.22f);
 
     //Atheneum Vaults    
     public static readonly int IA_VAULT_LVL10_ID    = 1000;
