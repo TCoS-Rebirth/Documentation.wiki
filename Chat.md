@@ -16,7 +16,7 @@ struct S2C_GAME_CHAT_SV2CL_ONMESSAGE {
 </code></pre>
 
 <pre><code>
-ChanelID's
+ChannelID's
 
 0  -  Local
 1  -  Zone
