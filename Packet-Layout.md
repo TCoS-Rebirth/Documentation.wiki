@@ -242,8 +242,8 @@ The layouts for Lod0-3 are listed below with variables appearing in the order th
  *   6-bits  Shoulder Right
  *   6-bits  Shoulder Left
  *   6-bits  Helmet
- *   6-bits  Shoes
- *   8-bits  Pants
+ *   6-bits  Shoes //Polymo: 7 bits
+ *   8-bits  Pants //Polymo: 7 bits
  *   6-bits  Glove right
  *   6-bits  Glove left
  */
