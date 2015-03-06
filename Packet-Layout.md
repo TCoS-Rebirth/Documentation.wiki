@@ -229,8 +229,8 @@ The layouts for Lod0-3 are listed below with variables appearing in the order th
 /*LOD2    Size = 15
  *   8-bits  Unused
  *   4-bits  Unused
- *   8-bits  Ranged Weapon ID
- *   6-bits  Shield ID
+ *   8-bits  Ranged Weapon ID //Polymo: 6 bits
+ *   6-bits  Shield ID //Polymo: 8 bits
  *   8-bits  Melee Weapon ID
  *   6-bits  Shin Right
  *   6-bits  Shin Left
