@@ -1,3 +1,4 @@
+<pre>
 manually collected ids for the character creation (C2S_CS_Create_Character)
 AppearanceIndex, Name, ItemID (' " ' = same as above)
 
@@ -76,3 +77,4 @@ Shoes
 40 Tanned Leather Shoes I 104961
 41 Tanned Leather Boots I 104959
 42 Tanned Leather Boots II 104960
+</pre>
