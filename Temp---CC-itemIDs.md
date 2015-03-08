@@ -1,5 +1,6 @@
 <pre>
-manually collected ids for the character creation (C2S_CS_Create_Character)
+manually collected ids for the character creation (C2S_CS_Create_Character) to be converted to real items on the server
+
 AppearanceIndex, Name, ItemID (' " ' = same as above)
 
 Torso
