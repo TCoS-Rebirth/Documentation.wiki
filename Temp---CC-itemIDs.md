@@ -1,4 +1,8 @@
 <pre>
+
+EDIT: apparently nearly all of these are wrong. hadn't tested them, but now that i did test some, i
+guess these have to be redone
+
 manually collected ids for the character creation (C2S_CS_Create_Character) 
 to be converted to real items on the server
 
