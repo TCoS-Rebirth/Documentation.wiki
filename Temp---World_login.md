@@ -77,16 +77,12 @@ S2C_WORLD_LOGIN {
     DWORD unknown41
   }
 // END OF SD_BASE_CHARACTER_INFO ?
-  /*
   DWORD unknownCount1 // must be 1
   unknownCount1 * {
     DWORD unknown42 // something with skilldeckID, must be 0
   }
   DWORD numLearnedSkills
-  numLearnedSkills * {
-    DWORD skillID
-    BYTE numSigilSlots
-  }
+  numLearnedSkills * DBSkillToken //see structs
   int numSkilldeckSkills
   numSkilldeckSkills * {
     int unknown45 //probably skilldeckID, must be 0
