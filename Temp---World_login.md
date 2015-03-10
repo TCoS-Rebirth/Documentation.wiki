@@ -84,13 +84,13 @@ S2C_WORLD_LOGIN {
   DWORD numLearnedSkills
   numLearnedSkills * {
     int skillID
-    byte SkillSlots
+    byte numSkillSlots
   }
   int numSkilldeckSkills
   numSkilldeckSkills * {
     int unknown45 //probably skilldeckID, must be 0
     int skillID
-    byte deckSlot (0-29, i.e. 5 = second row, first slot)
+    byte deckSlot //(0-29, i.e. 5 = second row, first slot)
   }
   DWORD unknownCount4
   unknownCount4 * {
