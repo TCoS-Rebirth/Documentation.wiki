@@ -82,7 +82,10 @@ S2C_WORLD_LOGIN {
     DWORD unknown42 // something with skilldeckID, must be 0
   }
   DWORD numLearnedSkills
-  numLearnedSkills * DBSkillToken //see structs
+  numLearnedSkills * {
+    int skillID
+    byte SkillSlots
+  }
   int numSkilldeckSkills
   numSkilldeckSkills * {
     int unknown45 //probably skilldeckID, must be 0
