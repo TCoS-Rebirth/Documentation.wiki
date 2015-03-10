@@ -563,6 +563,20 @@ class FSkill_Enums extends Object
     EWC_MeleeOrUnarmed 
   };
 
+  enum eSBNetworkRoles {
+    sbROLE_None ,
+    sbROLE_Server ,
+    sbROLE_Proxy ,
+    sbROLE_DBProxy ,
+    sbROLE_Client ,
+    sbROLE_RelevantLod0 ,
+    sbROLE_RelevantLod1 ,
+    sbROLE_RelevantLod2 ,
+    sbROLE_RelevantLod3 ,
+    sbROLE_ServerLocal ,
+    sbROLE_ClientLocal 
+  };
+
   enum ERotationMode {
     ERM_Unchanged ,
     ERM_Facing ,
