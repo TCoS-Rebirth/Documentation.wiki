@@ -286,6 +286,13 @@ struct S2C_CS_SELECT_CHARACTER_ACK (size = 4 bytes)
   struct PacketHeader header;
   int errorCode; // only 2 has a special value 
 };
+
+struct S2C_CS_DELETE_CHARACTER_ACK(size = 8 bytes)
+{
+  struct PacketHeader header;
+  int statusCode; //0= success, 1=NotOwningCharacter, 2=WrongPassword
+  int characterID;
+}
 ```
 
 *Note*: The S2C_CS_SELECT_CHARACTER_ACK packet is send only if there is an error. If there is no error, you can directly send a world prelogin then a world login packet.
