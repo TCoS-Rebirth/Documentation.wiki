@@ -108,7 +108,7 @@ struct SD_CHARACTER_SHEET_DATA
   byte  ExtraBodyPoints;
   byte  ExtraMindPoints;
   byte  ExtraFocusPoints;
-  byte  UnknwownByte;
+  byte  UnknwownByte; //not sure where i found it, but this could be ExtraAttributePoints
 }
 
 struct SD_ITEM
