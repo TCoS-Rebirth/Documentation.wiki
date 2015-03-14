@@ -67,7 +67,11 @@ enum GameMessageIds {
   S2C_GET_TEAM_INFO_ACK = 55,
   S2C_TEAM_CHARACTER_STATS_BASE = 56,
   S2C_TEAM_CHARACTER_STATS_UPDATE = 57,
-  C2S_CREATE_GUILD = 58,
+
+  C2S_CREATE_GUILD = 58, //Guildname, 50 guildlogo's options and 2 colors
+
+  C2S_LEAVE_GUILD = 70,
+
 
   C2S_GET_GUILD_INFO = 82,
   S2C_GET_GUILD_INFO_ACK = 83,
