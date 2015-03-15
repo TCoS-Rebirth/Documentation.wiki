@@ -211,4 +211,47 @@ ps_big_travel: (682,1032, 4872,545, 756,7335)
 maindeck: (17,34833, 1053,165, 510,0984)  
 ps_big_travel: (130556,3, 2921,828, 788,7335)  
 
+## Mount of Heroes
+
+### Mines
+MH_south_entrance_north: (50400,46, 9497,564, 4799,68)  
+MH_south_entrance_east: (53194,84, 22841,84, 4724,233)  
+Respawn_south: (39052, 27500, 3981,829)  
+MH_south_entrance_main: (50126,61, 18720,74, 3251,3)  
+Respawn_main: (52956, 22108, 2974,337)  
+Respawn_north: (48400, 13256, 3035,686)  
+mh_south_entrance_south: (40728,69, 31532,41, 4962,361)  
+
+### North
+tavern_entrance_north: (-120964, -2620, 76,26303)  
+tavern_entrance_south: (-121076, -1660, 77,22766)  
+MH_south_entrance_east: (37664, -392, 2825,984)  
+MH_scouredhills_entrance: (-30356, -8596, 162,7578)  
+MH_south_entrance_tunnel: (22768, 11980, 1115,538)  
+respawn_MH_docks: (-31708, -2968, -117,8909)  
+MH_south_entrance_west: (1324, 8316, 3001,781)  
+Docks_MH_north: (-44316,38, -9258,516, -1396,263)  
+tavern_exit_south: (23768, -24812, 4140,662)  
+respawn_MH_boltfort: (15191,71, -27767,04, 3344,388)  
+respawn_OrchardRing: (-10494,17, -12075,03, 6204,625)  
+tavern_exit_north: (23348, -25692, 4140,662)  
+
+### Scoured Hills
+respawn_MH_Scoured: (-27988,36, -19898,18, 1259,817)  
+MH_North_entrance: (-29892,03, -8654,245, 189,4696)  
+
+### South
+MH_mines_entrance_south: (40777,13, 29718,13, 5838,482)  
+MH_mines_entrance_north: (50618,82, 7278,102, 5832,455)  
+MH_mines_entrance_east: (53978,82, 22427,9, 5838,396)  
+MH_mines_entrance_main: (46707,63, 18157,53, 4701,747)  
+MH_north_entrance_west: (1836, 8772, 3056,244)  
+respawn_silvengrim: (-1467,755, 24242,44, 4549,672)  
+respawn_wildertarn: (41096,79, 5030,689, 4123,039)  
+MH_north_entrance_east: (38580, 176, 3041,08)  
+respawn_SpireOfStorms: (-20672,83, 16683,32, 4198,07)  
+MH_north_entrance_tunnel: (22788, 12444, 1130,303)  
+respawn_mohmines: (41165, 21931, 5152,987)  
+
+
 
