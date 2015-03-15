@@ -27,3 +27,10 @@ ChannelID's
 7  -  System message (yellow text)
 8  -  System popup
 </pre></code>
+
+<pre><code>
+struct C2S_GAME_EMOTES_CL2SV_EMOTE {
+  int senderID;
+  EContentEmote emote; //see enums
+}
+</pre></code>
