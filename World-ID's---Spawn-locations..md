@@ -148,3 +148,67 @@ PT_Aldenvault_entrance: (-64979,22, -43278,05, 6642,344)
 PT_Hoggsridge_entrance: (-56600,67, -55767,44, 6580,264)  
 Respawn_sorrowmist: (-60715,02, -49418,45, 6540,112)  
 
+## Deadspell
+### Athenaeum
+Vault_lvl10_entrance: (-3048, -1376, 1007)  
+Athenaeum_respawn: (12411,52, 46833,57, -30916,29)  
+Vault_lvl25_entrance: (-564, 0, -1233)  
+TSST_04_playerAthin: (-344,9442, -2,922789, 2607)  
+Vault_lvl35_entrance: (-2044, 2576, -2193)  
+Vault_lvl15_entrance: (-4664, 1024, -593)  
+Athenaeum_docks: (13286,81, 52277,96, -30950,22)  
+Vault_lvl50_entrance: (-436, 0, -3793)  
+Athenaeum_uphill: (1386,084, 6,522965, 84,37184)  
+Vault_lvl45_entrance: (-3056, -1532, -2833)  
+
+### Rawhead Landing
+rawhead_docks: (7264, -2240, 14,85239)  
+
+### Shardship Quests
+death_QSPA_playerstart: (-210942,7, 214529,3, 27)  
+death_PTHM_playerstart: (-212990,7, 214017,3, 27)  
+death_RFHR_playerstart: (-212990,7, 215041,3, 27)  
+death_DSRL_playerstart: (-212990,7, 216065,3, 27)  
+death_MHNR_playerstart: (-212990,7, 215553,3, 27)  
+death_PTGB_playerstart: (-212478,7, 214017,3, 27)  
+death_DSEX_playerstart: (-211454,7, 216065,3, 27)  
+SPFK_49_playerstart: (-131914,3, 106077,1, -202,2777)  
+death_QSAR_playerstart: (-212990,7, 214529,3, 27)  
+MACO_06_playerstart: (-21084, -27000, 2406,325)  
+ASOS_15_playerstart: (-131916,1, 106078,2, -202,2789)  
+death_DSHH_playerstart: (-212478,7, 216065,3, 27)  
+WIVI_17_playerstart: (-75459,97, -20395,03, 756,7335)  
+death_RFDS_playerstart: (-211454,7, 215041,3, 27)  
+death_DSAT_playerstart: (-211966,7, 216065,3, 27)  
+death_QSST_playerstart: (-211454,7, 214529,3, 27)  
+death_QSPI_playerstart: (-212478,7, 214529,3, 27)  
+death_DSSC_playerstart: (-210942,7, 216065,3, 27)  
+death_RFSL_playerstart: (-211966,7, 215041,3, 27)  
+TAOD_08_playerstart: (-75443,97, -153499, 756,7335)  
+FLCO_08_playerstart: (-21173,36, 105468, 2560,576)  
+death_QSFT_playerstart: (-211966,7, 214529,3, 27)  
+death_RFGL_playerstart: (-212478,7, 215041,3, 27)  
+FLCO_11_playerstart: (82329,28, 108294,7, 2395,354)  
+MACO_10_playerstart: (30056, -35100, 2395,354)  
+FLCO_10_playerstart: (30895,89, 105956, 2267,354)  
+BLTI_25_playerstart: (-75492, 105600, 2185,354)  
+FORG_playerstart: (204383,1, -47376,25, 637,837)  
+ROTT_19_playerstart: (-132061,6, -19732,63, 637,8048)  
+PWIS_09_playerstart: (-19948,18, -177220,2, 2222,343)  
+BLTI_26_playerstart: (-132332, -153112, 677,3542)  
+BLTI_07_playerstart: (29670,63, -176139,8, 2267,799)  
+BATH_08_playerstart: (200471,1, 89649,46, 2185,831)  
+
+### Shardship Travel Short
+ps_small_travel: (-0,2460938, -19900,37, 35,25517)  
+ps_small_big_armada: (-202099, 128629,5, 991,4793)  
+ps_big_travel: (209052,3, -158494,2, 756,7336)  
+
+### Silent Child
+ps_big_travel: (682,1032, 4872,545, 756,7335)  
+
+### Wildstorm
+maindeck: (17,34833, 1053,165, 510,0984)  
+ps_big_travel: (130556,3, 2921,828, 788,7335)  
+
+
