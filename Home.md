@@ -24,7 +24,7 @@ In etc/client/sb\_client.rc, modify the line with
 [![Global Workflow](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/GlobalLayout.png "Global Workflow")](https://raw.githubusercontent.com/wiki/TCoS-Rebirth/Documentation/GlobalLayout.png)
 
 The methods called in SB\_client makes the work of calling the ReadMessage<struct MessageType> and the "onBlablabla" callback related to it.  
-So by studying these methods, we should be able to understand the date wanted in the packet, and maybe even the *struct MessageType* layout.
+So by studying these methods, we should be able to understand the data wanted in the packet, and maybe even the *struct MessageType* layout.
 
 # Network #
 ## d\_mmos.dll ##
@@ -90,7 +90,7 @@ Login Server answers *L2C\_QUERY\_UNIVERSE\_LIST\_ACK* (status code?, universes 
 Client sends *C2L\_UNIVERSE\_SELECTED* (universe selected id)  
 Login Server answers *L2C\_UNIVERSE\_SELECTED\_ACK* (universe package's name, universe (game server) IP + port, and tkey)
 
-Client sends *CONNECT* to **Game Server** 
+Client sends *CONNECT* to **Game Server**  
 Beginning of the conversatiom between **Client** and **Game Server**     
 Client sends *C2L\_TRAVEL\_CONNECT* to Game Server (with tkey)  
 Client sends *DISCONNECT* to **Login Server** (disconnection reason "connect to game world")  
