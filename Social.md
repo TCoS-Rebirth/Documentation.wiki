@@ -31,6 +31,6 @@ ChannelID's
 <pre><code>
 struct C2S_GAME_EMOTES_CL2SV_EMOTE {
   int senderID;
-  EContentEmote emote; //see enums
+  byte EContentEmote emote; //see enums
 }
 </pre></code>
