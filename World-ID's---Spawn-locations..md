@@ -74,3 +74,44 @@ Here's the almost complete list with world ID's and in comment a possible spawn 
     public static readonly int GM_SHARD_ID = 7000; //  new FVector (1254,4140,2079);
     
     public static readonly int LIVE_TEST_SCRIPT_TEST_ID = 8000;
+
+## Spawn Locations
+### Hawksmouth
+tavern_entrance_south: (-190245,7, -159350,5, 6377,591)
+tavern_entrance_east: (-189521,7, -159842,5, 6373,231)
+tavern_entrance_north: (-190133,7, -160310,5, 6376,626)
+StartPoint_AcademySpellcaster: (-193842, -27892,26, 4382)
+Spirit_Entrance: (-205090,4, 2921,596, 4160,638)
+Soul_Entrance: (-204696,8, 13151,99, 4342,821)
+Rune_Entrance: (-193433,7, 13233,88, 4415,967)
+StartPoint_AcademyWarrior: (-193838, -41476,63, 4406,023)
+Soul_Exit: (-15645, -1943, 7416,065)
+tavern_entrance_west: (-191081,7, -159854,5, 6376,22)
+StartPoint_AcademyRogue: (-193838,2, -14331,26, 4382)
+spirit_Exit: (-12648, -11709, 7896,16)
+HM_tavern_entrance_west: (-13528, -2280, 7381,137)
+docks_entrance: (23858, 6854,636, 7193,064)
+HM_tavern_entrance_north: (-12896, -2768, 7380,643)
+Forge_Exit: (-9501, -11996, 7373,005)
+GAMESTART: (-15102,36, -7615,428, 8004,884)
+HM_tavern_entrance_east: (-11844, -2092, 7379,708)
+Forge_Entree: (-193349,5, 2458,272, 4139,289)
+RespawnPoint_HL: (-10396,67, 3030,237, 6795,459)
+Academy_Exit: (-20788,14, -12437,71, 8055,083)
+Rune_Exit: (-10346, -7220, 7399,087)
+PT_Aldenvault_entrance: (-22022,82, -7907,088, 7883,877)
+RespawnPoint_Docks: (22463,91, 4117,44, 7036,962)
+HM_tavern_entrance_south: (-13016, -1668, 7380,126)
+
+### Aldenvault
+PT_Brightvale_entrance_west: (-52225,78, -12812,36, 11559,55)
+Respawn_Point_Shadeborn: (-31144,44, -25572,06, 12151,68)
+PT_Hawksmouth_entrance: (-28844,97, -7541,244, 13552,12)
+PT_Hoggsridge_entrance_south: (-18304, -23308, 12751,04)
+PT_Hoggsridge_entrance_north: (-28984, -31556, 12267,3)
+Respawn_Point_Aldenvault: (-38791,95, 1727,594, 13684,27)
+Respawn_Point_Wagonwood: (-32131,54, -8581,332, 13508,27)
+PT_Brightvale_entrance_east: (-16079,22, 9200,035, 12537,25)
+Respawn_Point_ArmourgraveFields: (-48097,89, -14069,16, 11976,32)
+PT_Sorrowmist_entrance: (-38735,98, -30052,21, 12239,66)
+Respawn_Point_Pvpcave: (-38088,21, -26453,88, 12334,21)
