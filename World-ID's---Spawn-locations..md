@@ -115,3 +115,35 @@ PT_Brightvale_entrance_east: (-16079,22, 9200,035, 12537,25)
 Respawn_Point_ArmourgraveFields: (-48097,89, -14069,16, 11976,32)    
 PT_Sorrowmist_entrance: (-38735,98, -30052,21, 12239,66)   
 Respawn_Point_Pvpcave: (-38088,21, -26453,88, 12334,21)   
+
+### Brightvale
+Respawn_PTbrooding: (-74831,82, 7937,393, 6386,845)  
+Respawn_PTBrightvale: (-28991,59, 51930,13, 4908,213)  
+PT_Aldenvault_entrance_west: (-74028, 4208, 6334,273)  
+PT_Gravesbow_entrance_west: (-71556, 32380, 5910,831)  
+PT_Gravesbow_entrance_east: (-25056,28, 57460,95, 4333,009)  
+PT_Aldenvault_entrance_east: (-8971,082, 32724,15, 8730,496)  
+Respawn_PTNightroar: (-43807,85, 24039,18, 6069,103)  
+
+### Gravesbow
+Respawn_PTBathandril: (-20435,63, 62172,51, 4031,381)  
+PT_Brightvale_entrance_east: (-25008,49, 58340,87, 4342,838)  
+Docks_entrance: (-85461,57, 82911,36, 4105,556)  
+Respawn_PThornmaul: (-48711,39, 66569,03, 3734,123)  
+PT_Brightvale_entrance_west: (-71540, 33320, 5889,55)  
+Respawn_PTGravesbow: (-91892, 74322, 3674,753)  
+
+### Hoggsridge
+PT_aldenvault_entrance_north: (-27884, -32208, 12095,95)  
+Respawn_Hoggsharrow: (6477,316, -20302,23, 11774,54)  
+PT_aldenvault_entrance_south: (-17524, -23460, 12705,13)  
+PT_sorrowmist_entrance: (-29609,87, -39985,91, 9581,017)  
+Respawn_Ravensquay: (-21731,31, -50348,14, 11044)  
+Respawn_Hoggsridge: (6404,517, -35342,58, 10094,71)  
+Respawn_TarnflowFens: (-24739,48, -34670,58, 11866,71)  
+
+### Sorrowmist
+PT_Aldenvault_entrance: (-64979,22, -43278,05, 6642,344)  
+PT_Hoggsridge_entrance: (-56600,67, -55767,44, 6580,264)  
+Respawn_sorrowmist: (-60715,02, -49418,45, 6540,112)  
+
