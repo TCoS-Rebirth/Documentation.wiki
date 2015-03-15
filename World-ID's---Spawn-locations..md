@@ -258,18 +258,18 @@ respawn_mohmines: (41165, 21931, 5152,987)
 QS_Fountain_exit: (536,4472, -16688,9, 1148)  
 QS_Oracle_exit: (5984,912, -10554,49, -71,32596)  
 
-### Oracle
+### Oracle District
 qs_fountain_exit: (-8300,594, -7649,463, 984,1179)  
 qs_arena_exit: (14296, -2908, 696)  
 qs_statue_exit: (-9913,303, 10132,29, 341,3348)  
 qs_pit_exit: (4799,942, 10576,37, 243,3724)  
 qs_green_exit: (5936,39, -10333,89, -266,0649)  
 
-### Pit
+### Pit District
 QS_oracle_exit: (4691,942, 10456,37, 356,3724)  
 QS_statue_exit: (-7922,822, 16767,93, 433,2567)  
 
-### Statue
+### Statue District
 QS_oracle_exit: (-9823,146, 10050,14, 285,3348)  
 QS_Mines_exit: (-13495,48, 21336,61, 424)  
 QS_pit_exit: (-7874,822, 16771,93, 433,2567)  
