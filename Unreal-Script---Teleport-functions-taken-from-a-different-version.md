@@ -1,3 +1,8 @@
+```
+Naming:
+Claustroport = change of location/rotation inside a map
+Teleport = change of location/rotation and map
+```
 
 **From "SBGame.u":**
 
