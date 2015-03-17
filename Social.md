@@ -10,7 +10,7 @@ struct C2S_GAME_CHAT_CL2SV_SENDMESSAGE{
 struct S2C_GAME_CHAT_SV2CL_ONMESSAGE {
   string senderName
   string message,
-  byte channelID
+  int channelID
 }
 
 </code></pre>
