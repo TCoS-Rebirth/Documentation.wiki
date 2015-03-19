@@ -2,6 +2,8 @@
 These are generated via tool, but should be correct.
 to map the setids to items for the character creation
 
+Edit: apparently these are not 100% correct, the resourceID column is shifted 1 down
+
 SetIndex, ResourceID
 <code>
 ChestClothes
