@@ -105,6 +105,4 @@ struct S2C_REMOVED_FROM_TEAM {
 }
 
 XX_DISBAND_YY packets act like REMOVED_FROM_TEAM, as they effectively just clear the team, they can be all zero, or dont have to be read.
-
-struct 
 </pre></code>
