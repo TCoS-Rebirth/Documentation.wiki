@@ -92,7 +92,7 @@ struct S2C_TEAM_CHARACTER_STATS_BASE {
 struct S2C_TEAM_REMOVE_MEMBER {
   int teamID;
   int memberID;
-  int unknown;
+  int unknown; //values above 1 made my client crash
   int eTeamRemoveMemberCode reason; //enum
 }
 
